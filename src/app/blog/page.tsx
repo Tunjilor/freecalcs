@@ -194,10 +194,10 @@ const POSTS = [
   {
     slug:'what-is-tdee',
     title:'What is TDEE and How Many Calories Should You Eat?',
-    excerpt:'TDEE (Total Daily Energy Expenditure) is the most important number for weight management. Here is what it means, how to calculate it, and how to use it for your goals.',
+    excerpt:'How to calculate your TDEE step by step with the Mifflin-St Jeor equation, why the 3,500-calorie rule overpromises, and how much protein the 2025-2030 Dietary Guidelines recommend.',
     category:'Health',
     categoryColor:'#10b981',
-    readTime:'5 min',
+    readTime:'9 min',
     date:'Apr 28, 2026',
     related:'/tdee',
     relatedLabel:'TDEE Calculator',
