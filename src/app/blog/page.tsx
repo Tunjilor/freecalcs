@@ -238,13 +238,13 @@ const POSTS = [
   {
     slug:'pay-off-mortgage-early',
     title:'How to Pay Off Your Mortgage 10 Years Early',
-    excerpt:'Making small extra payments on your mortgage can save you tens of thousands of dollars. Here is exactly how to calculate the impact and the best strategies to pay off early.',
+    excerpt:'About $363 extra a month takes 10 years off a $320,000 mortgage at 6.5% and saves roughly $155,000. How monthly extras, biweekly payments, lump sums and recasting compare.',
     category:'Mortgage',
     categoryColor:'#2563eb',
-    readTime:'7 min',
+    readTime:'10 min',
     date:'Apr 10, 2026',
-    related:'/mortgage',
-    relatedLabel:'Mortgage Calculator',
+    related:'/mortgage-payoff',
+    relatedLabel:'Mortgage Payoff Calculator',
   },
   {
     slug:'compound-interest-explained',
