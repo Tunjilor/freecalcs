@@ -227,10 +227,10 @@ const POSTS = [
   {
     slug:'bmi-what-your-number-means',
     title:'BMI Calculator: What Your Number Really Means',
-    excerpt:'BMI is misunderstood by most people. Here is what your BMI number actually tells you, what it misses, and how to use it alongside other health metrics.',
+    excerpt:'How BMI is calculated, what the CDC categories mean, where BMI misleads, and the waist-to-height check that doctors now use alongside it, with worked examples.',
     category:'Health',
     categoryColor:'#10b981',
-    readTime:'5 min',
+    readTime:'9 min',
     date:'Apr 15, 2026',
     related:'/bmi',
     relatedLabel:'BMI Calculator',
