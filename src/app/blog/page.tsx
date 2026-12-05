@@ -260,10 +260,10 @@ const POSTS = [
   {
     slug:'2026-tax-brackets-guide',
     title:'2026 Federal Tax Brackets: Complete Guide',
-    excerpt:'The 2026 tax brackets under the extended TCJA explained clearly. Find your bracket, understand marginal vs effective rates, and learn 5 ways to lower your tax bill.',
+    excerpt:'Every 2026 federal bracket, the new $16,100 standard deduction and what changed under the One Big Beautiful Bill Act, with worked examples showing what real households owe.',
     category:'Taxes',
     categoryColor:'#ef4444',
-    readTime:'7 min',
+    readTime:'10 min',
     date:'Apr 1, 2026',
     related:'/tax',
     relatedLabel:'Income Tax Calculator',
