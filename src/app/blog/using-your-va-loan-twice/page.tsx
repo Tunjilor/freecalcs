@@ -276,33 +276,33 @@ export default function Article() {
           <h2 style={h2Style}>What I would tell another veteran before using the VA loan</h2>
           <p style={pStyle}>There are a few things I wish every veteran knew before buying with a VA loan.</p>
           <p style={pStyle}>
-            <strong>Get your Certificate of Eligibility early.</strong> Your COE proves to the lender that you are eligible
+            <strong>Get your Certificate of Eligibility early.</strong>{" "}Your COE proves to the lender that you are eligible
             for the benefit. Most VA lenders can pull it electronically, and in many cases it comes back quickly. If the
             lender needs documentation, it is usually something like your DD-214. If you have used the VA loan before, the
             COE also helps the lender understand your entitlement situation.
           </p>
           <p style={pStyle}>
-            <strong>Understand entitlement before your second purchase.</strong> If you sold your first VA-financed home and
+            <strong>Understand entitlement before your second purchase.</strong>{" "}If you sold your first VA-financed home and
             paid off the loan, you may be able to restore your entitlement and use the benefit again. If you still own the
             first home, the lender needs to calculate remaining entitlement, which can affect whether you can buy again with
             $0 down. Ask the lender early: &ldquo;Do I have full entitlement, restored entitlement, or remaining
             entitlement?&rdquo; That one question can save you a lot of confusion.
           </p>
           <p style={pStyle}>
-            <strong>Remember that VA looks at residual income, not just DTI.</strong> Most people talk about debt-to-income
+            <strong>Remember that VA looks at residual income, not just DTI.</strong>{" "}Most people talk about debt-to-income
             ratio. That matters, but VA loans also look at residual income — the money left over after major monthly
             obligations. I like this part of VA underwriting because it looks at whether a veteran has real breathing room in
             the budget, not just whether a percentage fits on paper. A strong residual income can sometimes help a borrower
             whose DTI is higher than a conventional lender might prefer.
           </p>
           <p style={pStyle}>
-            <strong>Shop more than one lender.</strong> Do not assume every lender treats VA loans the same way. They do
+            <strong>Shop more than one lender.</strong>{" "}Do not assume every lender treats VA loans the same way. They do
             not. Some are excellent with VA loans; some only do them occasionally; some understand disabled-veteran funding
             fee exemptions clearly and some need to be reminded. Even a small rate difference can cost or save you thousands
             over the life of a 30-year loan. You earned the benefit — make the lenders compete for it.
           </p>
           <p style={pStyle}>
-            <strong>Confirm the property meets VA standards.</strong> The VA appraisal is not just about value; the home
+            <strong>Confirm the property meets VA standards.</strong>{" "}The VA appraisal is not just about value; the home
             also has to meet VA&apos;s Minimum Property Requirements — safe, structurally sound, and sanitary. It is not a
             full home inspection, and you should still get your own, but the VA standards can catch serious problems.
           </p>

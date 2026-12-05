@@ -108,7 +108,7 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>What you&apos;re actually doing</h2>
             <p style={p}>
-              Using a HELOC to pay off cards doesn&apos;t erase the debt — it <span style={strong}>moves</span> it, and
+              Using a HELOC to pay off cards doesn&apos;t erase the debt — it <span style={strong}>moves</span>{" "}it, and
               changes what&apos;s backing it. Right now your card debt is <span style={strong}>unsecured</span>: if
               everything fell apart, the worst the card company can do is damage your credit and send it to collections. A
               HELOC is <span style={strong}>secured by your house</span>. Move the debt there and you&apos;ve traded a lower
@@ -126,12 +126,12 @@ export default function Article() {
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
               Say you owe <span style={strong}>$15,000 on cards at 22%</span>, and you can put <span style={strong}>$400
-              a month</span> toward it. Paying it off on the cards, that takes roughly <span style={strong}>five years and
+              a month</span>{" "}toward it. Paying it off on the cards, that takes roughly <span style={strong}>five years and
               about $10,000 in interest</span> — and that&apos;s only if you never charge another dollar. Pay just the
               minimum instead, and you&apos;re looking at 20-plus years.
             </p>
             <p style={p}>
-              Move that same $15,000 to a <span style={strong}>HELOC at 9%</span> and keep paying $400 a month, and
+              Move that same $15,000 to a <span style={strong}>HELOC at 9%</span>{" "}and keep paying $400 a month, and
               it&apos;s gone in under four years for roughly <span style={strong}>$2,600 in interest</span>. Same payment,
               same discipline — about <span style={strong}>$8,000 less interest</span>, and out of debt sooner. That, in a
               sentence, is the case for doing it.
@@ -176,17 +176,17 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Other things people get wrong</h2>
             <p style={p}>
-              <span style={strong}>Assuming the rate is fixed.</span> Most HELOCs carry a <span style={strong}>variable
-              rate</span> tied to the prime rate. The 9% you start with can climb if rates rise — and unlike a fixed loan,
+              <span style={strong}>Assuming the rate is fixed.</span>{" "}Most HELOCs carry a <span style={strong}>variable
+              rate</span>{" "}tied to the prime rate. The 9% you start with can climb if rates rise — and unlike a fixed loan,
               your payment moves with it. Budget as if the rate could be a couple of points higher than today&apos;s.
             </p>
             <p style={p}>
-              <span style={strong}>Ignoring closing costs and fees.</span> Some HELOCs carry appraisal, origination, or
+              <span style={strong}>Ignoring closing costs and fees.</span>{" "}Some HELOCs carry appraisal, origination, or
               annual fees. On a modest balance, those can eat into the interest you&apos;re saving — compare the real,
               all-in cost, not just the headline rate.
             </p>
             <p style={p}>
-              <span style={strong}>Coasting through the interest-only period.</span> Many HELOCs let you pay interest-only
+              <span style={strong}>Coasting through the interest-only period.</span>{" "}Many HELOCs let you pay interest-only
               for the first several years. That keeps the payment low but doesn&apos;t reduce the balance, and the payment
               jumps when the repayment period begins. If you consolidate onto a HELOC, make sure you&apos;re actually
               paying down principal — not just servicing it.
@@ -198,24 +198,24 @@ export default function Article() {
             <h2 style={h2}>So — should you?</h2>
             <p style={p}>
               For most people in this exact situation — a <span style={strong}>steady income</span>, card debt at
-              genuinely high rates, <span style={strong}>real equity</span> in the home, and honest confidence you
+              genuinely high rates, <span style={strong}>real equity</span>{" "}in the home, and honest confidence you
               <span style={strong}> won&apos;t run the cards back up</span> — the math favors moving the debt to a lower
               rate and killing the 22% first. The interest savings are large and real.
             </p>
             <p style={p}>But don&apos;t do it if any of these three things is true:</p>
             <p style={p}>
-              <span style={strong}>1. Your income is shaky, or the payment would stretch you.</span> You&apos;re putting
+              <span style={strong}>1. Your income is shaky, or the payment would stretch you.</span>{" "}You&apos;re putting
               your home on the line now, not just your credit score. Unsecured debt is survivable in a crisis; a secured
               debt you can&apos;t pay is a foreclosure risk.
             </p>
             <p style={p}>
-              <span style={strong}>2. You&apos;re not sure the cards will stay at zero.</span> If there&apos;s a real
+              <span style={strong}>2. You&apos;re not sure the cards will stay at zero.</span>{" "}If there&apos;s a real
               chance you&apos;ll run them back up, this move can leave you worse off. Be honest with yourself — the trap is
               common for a reason.
             </p>
             <p style={p}>
               <span style={strong}>3. The rate isn&apos;t much lower after fees, or it&apos;s variable and a rise would
-              hurt.</span> If a fixed-rate personal loan gets you a similar rate without putting your house on the line,
+              hurt.</span>{" "}If a fixed-rate personal loan gets you a similar rate without putting your house on the line,
               that&apos;s often the safer trade.
             </p>
             <p style={p}>

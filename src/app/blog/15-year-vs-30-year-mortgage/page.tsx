@@ -113,12 +113,12 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>What each one actually gives you</h2>
             <p style={p}>
-              The <span style={strong}>15-year</span> comes with a lower interest rate, far less total interest, and much
+              The <span style={strong}>15-year</span>{" "}comes with a lower interest rate, far less total interest, and much
               faster equity — you own the home outright in half the time. The price of all that is a
               <span style={strong}> much higher required monthly payment.</span>
             </p>
             <p style={p}>
-              The <span style={strong}>30-year</span> flips it: a <span style={strong}>lower, more comfortable payment</span>
+              The <span style={strong}>30-year</span>{" "}flips it: a <span style={strong}>lower, more comfortable payment</span>{" "}
               and more monthly flexibility, at the cost of more total interest and slower equity. Neither is &quot;the
               smart one&quot; in the abstract — they&apos;re optimized for different things. The 15 optimizes for total cost
               and speed; the 30 optimizes for cash-flow breathing room.
@@ -130,13 +130,13 @@ export default function Article() {
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
               Take a <span style={strong}>$300,000 loan</span>. A 15-year around 5.75% runs about
-              <span style={strong}> $2,491 a month</span> and costs roughly <span style={strong}>$148,000 in total
+              <span style={strong}> $2,491 a month</span>{" "}and costs roughly <span style={strong}>$148,000 in total
               interest</span>. A 30-year around 6.5% runs about <span style={strong}>$1,896 a month</span> — nearly
               <span style={strong}> $600 less</span> — but costs about <span style={strong}>$383,000 in interest</span>.
             </p>
             <p style={p}>
               So on paper the 15-year is dramatically cheaper: it saves you around <span style={strong}>$234,000 in
-              interest</span> over the life of the loan. That&apos;s a real, enormous number — and it&apos;s why &quot;the
+              interest</span>{" "}over the life of the loan. That&apos;s a real, enormous number — and it&apos;s why &quot;the
               15 is cheaper&quot; is completely true. The question the total doesn&apos;t answer is whether you can
               comfortably carry that extra $600 every single month for 15 years, no matter what life does.
             </p>
@@ -155,18 +155,18 @@ export default function Article() {
               Here&apos;s the move that splits the difference. Take the <span style={strong}>30-year</span>, but
               voluntarily pay the <span style={strong}>15-year amount</span> — about $2,491 instead of the required $1,896.
               That extra $595 goes straight to principal. You&apos;d pay the loan off in roughly
-              <span style={strong}> 16 years</span> and cut total interest to about <span style={strong}>$187,000</span> —
-              saving around <span style={strong}>$195,000</span> versus the vanilla 30-year.
+              <span style={strong}> 16 years</span>{" "}and cut total interest to about <span style={strong}>$187,000</span> —
+              saving around <span style={strong}>$195,000</span>{" "}versus the vanilla 30-year.
             </p>
             <p style={p}>
-              The magic is the <span style={strong}>flexibility</span>: because your <span style={strong}>required</span>
+              The magic is the <span style={strong}>flexibility</span>: because your <span style={strong}>required</span>{" "}
               payment is still only $1,896, a bad month, a job change, or a big surprise lets you drop back to the lower
               amount without penalty — something a true 15-year contract never allows. The{" "}
-              <a href="/loan-payoff" style={inlineLink}>loan payoff calculator</a> shows exactly how paying the higher
+              <a href="/loan-payoff" style={inlineLink}>loan payoff calculator</a>{" "}shows exactly how paying the higher
               amount on a 30-year plays out.
             </p>
             <p style={p}>
-              The honest catch: the hybrid doesn&apos;t <span style={strong}>fully</span> match a true 15-year, because
+              The honest catch: the hybrid doesn&apos;t <span style={strong}>fully</span>{" "}match a true 15-year, because
               you&apos;re stuck at the 30-year&apos;s higher rate (6.5% vs 5.75%). That rate gap costs you roughly $39,000
               more than the real 15 would. So the hybrid buys flexibility for a real, but modest, price — you give up a
               little of the savings to keep your escape hatch.
@@ -183,11 +183,11 @@ export default function Article() {
               flexibility and cushion — the very thing you might need when income drops.
             </p>
             <p style={p}>
-              Which side wins depends on three honest questions. <span style={strong}>How stable is your income?</span> A
+              Which side wins depends on three honest questions. <span style={strong}>How stable is your income?</span>{" "}A
               secure, comfortable budget can absorb the higher payment; a tight or variable one can&apos;t safely.
-              <span style={strong}> Would you actually invest or use the difference well?</span> The 30-year&apos;s lower
+              <span style={strong}> Would you actually invest or use the difference well?</span>{" "}The 30-year&apos;s lower
               payment only wins if that ~$600 goes somewhere productive rather than evaporating into spending. And
-              <span style={strong}> how much do you value guaranteed savings versus flexibility?</span> The 15 hands you
+              <span style={strong}> how much do you value guaranteed savings versus flexibility?</span>{" "}The 15 hands you
               certainty; the 30 hands you options. Both are legitimate things to want.
             </p>
           </div>
@@ -196,24 +196,24 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes</h2>
             <p style={p}>
-              <span style={strong}>Stretching into a 15-year payment with no cushion.</span> The interest savings mean
+              <span style={strong}>Stretching into a 15-year payment with no cushion.</span>{" "}The interest savings mean
               nothing if the payment leaves you one setback from disaster. A 15-year is for when the higher payment fits
               comfortably with an emergency fund still intact — not when it&apos;s a stretch.
             </p>
             <p style={p}>
-              <span style={strong}>Choosing the 30 &quot;for flexibility,&quot; then wasting it.</span> Taking the
+              <span style={strong}>Choosing the 30 &quot;for flexibility,&quot; then wasting it.</span>{" "}Taking the
               30-year for the lower payment and then neither paying extra nor investing the difference is the worst of both
               worlds — you get the higher total interest and no benefit from the flexibility. If you pick the 30, have a
               plan for the difference.
             </p>
             <p style={p}>
-              <span style={strong}>Underrating the value of forced savings.</span> The 15-year&apos;s discipline is
-              valuable precisely <span style={strong}>because</span> most people won&apos;t voluntarily pay extra on a
+              <span style={strong}>Underrating the value of forced savings.</span>{" "}The 15-year&apos;s discipline is
+              valuable precisely <span style={strong}>because</span>{" "}most people won&apos;t voluntarily pay extra on a
               30-year, year after year. Be honest about whether you&apos;re actually the type who will — if not, the 15&apos;s
               &quot;you must&quot; may serve you better than the 30&apos;s &quot;you could.&quot;
             </p>
             <p style={p}>
-              <span style={strong}>Fixating on the rate gap alone.</span> A lower rate is nice, but the real decision is
+              <span style={strong}>Fixating on the rate gap alone.</span>{" "}A lower rate is nice, but the real decision is
               about the payment: whether you can carry it safely for the whole term. Don&apos;t let a half-point rate
               difference talk you into a payment your budget can&apos;t reliably handle.
             </p>
@@ -223,24 +223,24 @@ export default function Article() {
           <div style={{ marginBottom: 8 }}>
             <h2 style={h2}>So — which should you choose?</h2>
             <p style={p}>
-              <span style={strong}>Choose the 15-year</span> if the higher payment fits comfortably in your budget with a
+              <span style={strong}>Choose the 15-year</span>{" "}if the higher payment fits comfortably in your budget with a
               cushion to spare, your income is stable, and you value the guaranteed interest savings and the discipline of
               being forced to build equity fast. For a secure earner who wants certainty, the 15 is a powerful, wealth-
               building choice — and the lower rate makes it genuinely cheaper.
             </p>
             <p style={p}>Lean toward the <span style={strong}>30-year</span> — ideally paid like a 15 — if any of these fits:</p>
             <p style={p}>
-              <span style={strong}>1. You want flexibility or your income varies.</span> The lower required payment is
+              <span style={strong}>1. You want flexibility or your income varies.</span>{" "}The lower required payment is
               insurance against a bad month. Pay extra when you can, drop back when you must — the hybrid gives you most of
               the savings without the rigid commitment.
             </p>
             <p style={p}>
-              <span style={strong}>2. You&apos;d genuinely put the difference to better use.</span> If that ~$600 would go
+              <span style={strong}>2. You&apos;d genuinely put the difference to better use.</span>{" "}If that ~$600 would go
               toward a full employer match, high-interest debt, or investments you&apos;ll actually fund, the 30-year&apos;s
               lower payment can be the smarter allocation — as long as you truly do it.
             </p>
             <p style={p}>
-              <span style={strong}>3. The 15-year payment is a stretch.</span> If it would leave you house-poor or wipe
+              <span style={strong}>3. The 15-year payment is a stretch.</span>{" "}If it would leave you house-poor or wipe
               out your emergency fund, the 30-year isn&apos;t the lazy choice — it&apos;s the safe one. Take it, and pay
               extra toward the 15-year pace in the months you comfortably can.
             </p>

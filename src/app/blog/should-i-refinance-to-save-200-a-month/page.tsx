@@ -111,7 +111,7 @@ export default function Article() {
             <h2 style={h2}>Where the $200 actually comes from</h2>
             <p style={p}>
               A lower payment comes from one or both of two things: a <span style={strong}>lower interest rate</span>, or a
-              <span style={strong}> longer term</span> that spreads the balance over more years. Those are very different.
+              <span style={strong}> longer term</span>{" "}that spreads the balance over more years. Those are very different.
               A lower rate genuinely saves you money. A longer term just rearranges it — and often costs you more overall.
             </p>
             <p style={p}>
@@ -125,14 +125,14 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Truth #1: the break-even</h2>
             <p style={p}>
-              Because you pay those costs up front, the savings have to <span style={strong}>earn them back</span> before
+              Because you pay those costs up front, the savings have to <span style={strong}>earn them back</span>{" "}before
               you come out ahead. That&apos;s your break-even: closing costs divided by monthly savings.
             </p>
             <p style={p}>
-              Save <span style={strong}>$200 a month</span> on a refinance that costs <span style={strong}>$5,000</span>,
+              Save <span style={strong}>$200 a month</span>{" "}on a refinance that costs <span style={strong}>$5,000</span>,
               and your break-even is <span style={strong}>about 25 months</span> — a little over two years. Stay past that
-              and the savings are real. But if you sell, move, or refinance again <span style={strong}>before</span> then,
-              you never recouped the costs — you actually <span style={strong}>lost money</span> on the deal, no matter how
+              and the savings are real. But if you sell, move, or refinance again <span style={strong}>before</span>{" "}then,
+              you never recouped the costs — you actually <span style={strong}>lost money</span>{" "}on the deal, no matter how
               nice the lower payment felt.
             </p>
             <CalcCTA
@@ -147,19 +147,19 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Truth #2: the term-reset trap</h2>
             <p style={p}>
-              This is the one most people miss. Say you took a <span style={strong}>$300,000 mortgage at 6.5%</span> and
+              This is the one most people miss. Say you took a <span style={strong}>$300,000 mortgage at 6.5%</span>{" "}and
               you&apos;re five years in — your payment is about <span style={strong}>$1,900</span>, you owe roughly
               <span style={strong}> $280,000</span>, and you have 25 years left. A lender offers to refinance that balance
               into a fresh <span style={strong}>30-year loan at 6.0%</span>. Your payment drops to about
-              <span style={strong}> $1,685</span> — a tidy <span style={strong}>$210 a month</span> less.
+              <span style={strong}> $1,685</span> — a tidy <span style={strong}>$210 a month</span>{" "}less.
             </p>
             <p style={p}>
-              Here&apos;s the catch. Finishing your <span style={strong}>old</span> loan would cost you about
-              <span style={strong}> $288,000</span> in remaining interest. The <span style={strong}>new</span> 30-year loan
-              — even at the lower 6.0% rate — costs about <span style={strong}>$325,000</span> in interest. That&apos;s
+              Here&apos;s the catch. Finishing your <span style={strong}>old</span>{" "}loan would cost you about
+              <span style={strong}> $288,000</span>{" "}in remaining interest. The <span style={strong}>new</span>{" "}30-year loan
+              — even at the lower 6.0% rate — costs about <span style={strong}>$325,000</span>{" "}in interest. That&apos;s
               roughly <span style={strong}>$37,000 MORE</span>, despite the lower rate, because you just re-stretched 25
               years of loan back out to 30. The lower payment didn&apos;t save you money; it <span style={strong}>hid a
-              higher lifetime cost</span> behind a smaller number.
+              higher lifetime cost</span>{" "}behind a smaller number.
             </p>
           </div>
 
@@ -171,17 +171,17 @@ export default function Article() {
               Two clean ways to do it:
             </p>
             <p style={p}>
-              <span style={strong}>Refinance into a shorter term.</span> Take the 6.0% rate on a{" "}
-              <span style={strong}>25-year</span> loan instead of 30. The payment is about $1,809 — still a bit lower than
+              <span style={strong}>Refinance into a shorter term.</span>{" "}Take the 6.0% rate on a{" "}
+              <span style={strong}>25-year</span>{" "}loan instead of 30. The payment is about $1,809 — still a bit lower than
               your old $1,900 — but total interest drops to about <span style={strong}>$262,000</span>, saving roughly
-              <span style={strong}> $26,000</span> versus your old loan.
+              <span style={strong}> $26,000</span>{" "}versus your old loan.
             </p>
             <p style={p}>
-              <span style={strong}>Or keep paying your old amount.</span> Take the new lower rate, but keep sending about
+              <span style={strong}>Or keep paying your old amount.</span>{" "}Take the new lower rate, but keep sending about
               $1,900 a month instead of the new $1,685. That extra $210 goes straight to principal — you&apos;d pay the loan
-              off in about <span style={strong}>22.6 years</span> (sooner than the 25 you had left) and save around
-              <span style={strong}> $56,000</span> in interest. This is the strongest version of the move; the{" "}
-              <a href="/loan-payoff" style={inlineLink}>loan payoff calculator</a> shows exactly what keeping the old
+              off in about <span style={strong}>22.6 years</span>{" "}(sooner than the 25 you had left) and save around
+              <span style={strong}> $56,000</span>{" "}in interest. This is the strongest version of the move; the{" "}
+              <a href="/loan-payoff" style={inlineLink}>loan payoff calculator</a>{" "}shows exactly what keeping the old
               payment does.
             </p>
           </div>
@@ -193,7 +193,7 @@ export default function Article() {
               Two things can&apos;t be settled by a formula. First, your break-even depends on{" "}
               <span style={strong}>how long you&apos;ll stay</span> — and nobody knows that for certain. A job change, a
               growing family, or a move can arrive before the savings catch up to the costs. Second, and more subtly:
-              <span style={strong}> &quot;lower payment&quot; and &quot;cheaper loan&quot; are not the same thing.</span> A
+              <span style={strong}> &quot;lower payment&quot; and &quot;cheaper loan&quot; are not the same thing.</span>{" "}A
               refinance can do either, both, or neither, and the monthly number alone won&apos;t tell you which.
             </p>
             <p style={p}>
@@ -207,22 +207,22 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes</h2>
             <p style={p}>
-              <span style={strong}>Chasing the monthly payment and ignoring the break-even.</span> If you might move before
+              <span style={strong}>Chasing the monthly payment and ignoring the break-even.</span>{" "}If you might move before
               you recoup the closing costs, a lower payment is a loss dressed up as a win. Always check how many months it
               takes to earn the costs back.
             </p>
             <p style={p}>
-              <span style={strong}>Not noticing the term reset.</span> A fresh 30-year loan can raise your total interest
+              <span style={strong}>Not noticing the term reset.</span>{" "}A fresh 30-year loan can raise your total interest
               even at a lower rate. Compare lifetime interest, not just the payment — and refinance to a shorter or matching
               term when you can.
             </p>
             <p style={p}>
-              <span style={strong}>Rolling closing costs into the loan and calling it &quot;no-cost.&quot;</span> Those
+              <span style={strong}>Rolling closing costs into the loan and calling it &quot;no-cost.&quot;</span>{" "}Those
               costs don&apos;t vanish — you borrow them and pay interest on them for years. Include them in your break-even
               instead of pretending they&apos;re free.
             </p>
             <p style={p}>
-              <span style={strong}>Refinancing again and again.</span> Each refinance resets the clock and stacks new
+              <span style={strong}>Refinancing again and again.</span>{" "}Each refinance resets the clock and stacks new
               closing costs. Serial refinancing to chase a lower payment can keep you perpetually early in an
               interest-heavy schedule, never really building equity.
             </p>
@@ -232,25 +232,25 @@ export default function Article() {
           <div style={{ marginBottom: 8 }}>
             <h2 style={h2}>So — should you refinance?</h2>
             <p style={p}>
-              Refinance if <span style={strong}>both</span> things are true: you&apos;re confident you&apos;ll stay in the
+              Refinance if <span style={strong}>both</span>{" "}things are true: you&apos;re confident you&apos;ll stay in the
               home <span style={strong}>well past your break-even</span>, and the lifetime math still works — meaning you
-              take the lower rate <span style={strong}>without</span> re-stretching the term, by choosing a shorter term or
+              take the lower rate <span style={strong}>without</span>{" "}re-stretching the term, by choosing a shorter term or
               keeping your old payment. That combination is a genuine, money-saving win.
             </p>
             <p style={p}>Hold off, or think harder, if any of these fits you:</p>
             <p style={p}>
-              <span style={strong}>1. You might move or sell within a couple of years.</span> If there&apos;s a real chance
+              <span style={strong}>1. You might move or sell within a couple of years.</span>{" "}If there&apos;s a real chance
               you&apos;ll leave before break-even, the closing costs likely won&apos;t pay off — a lower payment you keep
               only briefly is a net loss.
             </p>
             <p style={p}>
-              <span style={strong}>2. The only way it lowers the payment is by re-stretching to a fresh 30 years.</span> If
+              <span style={strong}>2. The only way it lowers the payment is by re-stretching to a fresh 30 years.</span>{" "}If
               the &quot;savings&quot; come from adding years rather than a lower rate, you may pay more over the life of the
               loan. That&apos;s a cash-flow choice, not a savings one — fine if you truly need the lower payment, but know
               which it is.
             </p>
             <p style={p}>
-              <span style={strong}>3. You&apos;d roll in the costs and haven&apos;t checked the real break-even.</span> A
+              <span style={strong}>3. You&apos;d roll in the costs and haven&apos;t checked the real break-even.</span>{" "}A
               &quot;no-cost&quot; refinance still has costs. Run the actual numbers before you sign — if the break-even is
               longer than you&apos;ll stay, it&apos;s not the deal it looks like.
             </p>

@@ -156,7 +156,7 @@ export default function Article() {
           <p style={pStyle}>
             The headline benefits are real: 0% down payment and no monthly mortgage insurance, even with nothing down —
             which is what makes VA loans so often{' '}
-            <a href="/blog/fha-vs-conventional-vs-va-vs-usda" style={linkStyle}>the cheapest option over time</a> for
+            <a href="/blog/fha-vs-conventional-vs-va-vs-usda" style={linkStyle}>the cheapest option over time</a>{" "}for
             those who qualify. In place of insurance, the VA charges a one-time funding fee, typically around 2.15% of
             the loan for first-time use with no down payment (it&apos;s lower with a down payment, higher for subsequent
             uses). The fee can be rolled into the loan rather than paid at closing, and — importantly — veterans

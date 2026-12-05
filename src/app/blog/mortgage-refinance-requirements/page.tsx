@@ -100,11 +100,11 @@ export default function Article() {
         <section style={{ marginBottom: 32 }}>
           <h2 style={h2Style}>The general requirements</h2>
           <p style={pStyle}>No matter which loan you&apos;re refinancing, lenders look at the same core factors.</p>
-          <p style={pStyle}><strong style={labelStyle}>Credit score:</strong> Around 620 is the common floor for a conventional refinance. FHA refinances can go lower, and streamline options may skip the credit check entirely. Cash-out refinances usually want a higher score, often 640 or above.</p>
-          <p style={pStyle}><strong style={labelStyle}>Equity (and LTV):</strong> Most lenders want you to have at least 20% equity — meaning your loan is 80% or less of the home&apos;s value. For a cash-out refinance, you generally have to leave 20% equity in the home, so 80% LTV is the typical ceiling (VA is the main exception). Streamline refinances are far more flexible on equity.</p>
-          <p style={pStyle}><strong style={labelStyle}>Debt-to-income ratio:</strong> Lenders usually want your total monthly debts below about 43% of gross income, though some allow up to 50% with strong credit. Cash-out refinances often require a lower DTI.</p>
-          <p style={pStyle}><strong style={labelStyle}>Payment history:</strong> Your current mortgage needs to be in good standing — typically no late payments in the last 6 to 12 months.</p>
-          <p style={pStyle}><strong style={labelStyle}>Closing costs:</strong> Expect 2% to 6% of the loan amount. You can sometimes roll these into the new loan instead of paying out of pocket, though that increases your balance.</p>
+          <p style={pStyle}><strong style={labelStyle}>Credit score:</strong>{" "}Around 620 is the common floor for a conventional refinance. FHA refinances can go lower, and streamline options may skip the credit check entirely. Cash-out refinances usually want a higher score, often 640 or above.</p>
+          <p style={pStyle}><strong style={labelStyle}>Equity (and LTV):</strong>{" "}Most lenders want you to have at least 20% equity — meaning your loan is 80% or less of the home&apos;s value. For a cash-out refinance, you generally have to leave 20% equity in the home, so 80% LTV is the typical ceiling (VA is the main exception). Streamline refinances are far more flexible on equity.</p>
+          <p style={pStyle}><strong style={labelStyle}>Debt-to-income ratio:</strong>{" "}Lenders usually want your total monthly debts below about 43% of gross income, though some allow up to 50% with strong credit. Cash-out refinances often require a lower DTI.</p>
+          <p style={pStyle}><strong style={labelStyle}>Payment history:</strong>{" "}Your current mortgage needs to be in good standing — typically no late payments in the last 6 to 12 months.</p>
+          <p style={pStyle}><strong style={labelStyle}>Closing costs:</strong>{" "}Expect 2% to 6% of the loan amount. You can sometimes roll these into the new loan instead of paying out of pocket, though that increases your balance.</p>
         </section>
 
         <section style={{ marginBottom: 32 }}>
@@ -164,7 +164,7 @@ export default function Article() {
             easier to qualify for, with more flexible LTV. If you want to borrow against your equity, you&apos;re doing a
             cash-out refinance — expect a higher credit bar, a lower DTI ceiling, and an 80% LTV cap (100% for VA).
             Knowing which one you want tells you most of what you&apos;ll need. Either way, run your target rate and
-            balance through our <a href="/mortgage" style={linkStyle}>mortgage calculator</a> to estimate the new payment
+            balance through our <a href="/mortgage" style={linkStyle}>mortgage calculator</a>{" "}to estimate the new payment
             before you apply.
           </p>
         </section>

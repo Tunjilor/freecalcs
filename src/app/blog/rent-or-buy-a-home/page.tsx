@@ -113,11 +113,11 @@ export default function Article() {
               &quot;Rent is wasted, a mortgage builds equity&quot; sounds obvious, but it hides two things. First, in the
               early years <span style={strong}>most of your mortgage payment is interest</span>, not equity — you&apos;re
               &quot;throwing away&quot; money to the bank just like a renter throws it to a landlord. Second, owning comes
-              with a stack of costs that build <span style={strong}>no</span> equity at all:
+              with a stack of costs that build <span style={strong}>no</span>{" "}equity at all:
             </p>
             <p style={p}>
-              <span style={strong}>Closing costs</span> of 2–5% to buy and <span style={strong}>6%+ to sell</span>.
-              <span style={strong}> Property tax</span> (roughly 0.5–2.5% of value a year). <span style={strong}>Homeowners
+              <span style={strong}>Closing costs</span>{" "}of 2–5% to buy and <span style={strong}>6%+ to sell</span>.
+              <span style={strong}> Property tax</span>{" "}(roughly 0.5–2.5% of value a year). <span style={strong}>Homeowners
               insurance.</span> <span style={strong}>Maintenance</span> — budget about 1% of the home&apos;s value every
               year for the roof, HVAC, and the surprises. And the quietest one: the <span style={strong}>opportunity cost
               of your down payment</span> — tens of thousands of dollars locked in the house that could otherwise be
@@ -130,25 +130,25 @@ export default function Article() {
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
               Suppose you can <span style={strong}>rent for $2,200 a month</span>, or <span style={strong}>buy a $400,000
-              home</span> with 20% down ($80,000) at 6.5%. The mortgage payment alone is about $2,020 — right around your
+              home</span>{" "}with 20% down ($80,000) at 6.5%. The mortgage payment alone is about $2,020 — right around your
               rent, which is where the &quot;might as well buy&quot; instinct comes from. But that&apos;s not the real cost
               of owning.
             </p>
             <p style={p}>
-              Add roughly <span style={strong}>$370 property tax, $125 insurance, and $335 maintenance</span> a month, and
+              Add roughly <span style={strong}>$370 property tax, $125 insurance, and $335 maintenance</span>{" "}a month, and
               owning actually runs about <span style={strong}>$2,850 a month</span> — some <span style={strong}>$650 more
               than renting</span>. On top of that you&apos;ve tied up $80,000 that could have been invested, and paid about
-              <span style={strong}> $10,000 in closing costs</span> to get in.
+              <span style={strong}> $10,000 in closing costs</span>{" "}to get in.
             </p>
             <p style={p}>
-              <span style={strong}>Over a short horizon — say 3 years — buying usually loses.</span> Your payments have
+              <span style={strong}>Over a short horizon — say 3 years — buying usually loses.</span>{" "}Your payments have
               barely touched the principal, modest appreciation gets eaten by the ~6% cost to sell, and the down payment
               that could&apos;ve been invested at ~7% sat in the walls. Renting and investing the difference often comes out
               ahead.
             </p>
             <p style={p}>
-              <span style={strong}>Over a long horizon — 10+ years — buying typically pulls ahead.</span> At about 3%
-              appreciation a $400,000 home is worth roughly <span style={strong}>$537,000</span> in ten years, more of each
+              <span style={strong}>Over a long horizon — 10+ years — buying typically pulls ahead.</span>{" "}At about 3%
+              appreciation a $400,000 home is worth roughly <span style={strong}>$537,000</span>{" "}in ten years, more of each
               payment goes to principal, your fixed mortgage stops feeling expensive as rents keep rising, and the one-time
               transaction costs spread thin. Time is what makes buying win.
             </p>
@@ -169,16 +169,16 @@ export default function Article() {
               aren&apos;t knowable in advance.
             </p>
             <p style={p}>
-              <span style={strong}>How long you&apos;ll actually stay.</span> Jobs, relationships, and life change; the
+              <span style={strong}>How long you&apos;ll actually stay.</span>{" "}Jobs, relationships, and life change; the
               five-year plan becomes a two-year reality more often than people expect. <span style={strong}>Whether
-              you&apos;d truly invest the difference.</span> Renting only wins if that $650 a month and the $80,000 down
+              you&apos;d truly invest the difference.</span>{" "}Renting only wins if that $650 a month and the $80,000 down
               payment actually get invested — if they&apos;d be spent, the forced savings of a mortgage may serve you
               better. And <span style={strong}>the market</span> — appreciation is an assumption, not a promise; homes can
               stagnate or fall for a decade.
             </p>
             <p style={p}>
-              There&apos;s also a side of this no spreadsheet captures: the <span style={strong}>stability and control</span>
-              of owning — no landlord, no forced moves, paint it any color you like — versus the <span style={strong}>freedom</span>
+              There&apos;s also a side of this no spreadsheet captures: the <span style={strong}>stability and control</span>{" "}
+              of owning — no landlord, no forced moves, paint it any color you like — versus the <span style={strong}>freedom</span>{" "}
               of renting to pick up and go. Those are real, and they&apos;re personal. The math tells you the price of each
               choice; it can&apos;t tell you how much the non-financial parts are worth to you.
             </p>
@@ -188,23 +188,23 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes</h2>
             <p style={p}>
-              <span style={strong}>Comparing rent to just the mortgage payment.</span> The payment is only part of owning.
+              <span style={strong}>Comparing rent to just the mortgage payment.</span>{" "}The payment is only part of owning.
               Add tax, insurance, maintenance, and transaction costs before you decide — that&apos;s the comparison that
               tells the truth.
             </p>
             <p style={p}>
-              <span style={strong}>Assuming you&apos;ll stay long-term.</span> Most people overestimate how long
+              <span style={strong}>Assuming you&apos;ll stay long-term.</span>{" "}Most people overestimate how long
               they&apos;ll keep a home. If there&apos;s a real chance you move within a few years, that alone can tip the
               answer toward renting.
             </p>
             <p style={p}>
-              <span style={strong}>Buying at the edge of what you can afford.</span> Stretching to the top of your budget
+              <span style={strong}>Buying at the edge of what you can afford.</span>{" "}Stretching to the top of your budget
               leaves nothing for the maintenance surprises and makes you house-poor. Check a comfortable price with the{" "}
-              <a href="/home-affordability" style={inlineLink}>home affordability calculator</a> before you fall for a
+              <a href="/home-affordability" style={inlineLink}>home affordability calculator</a>{" "}before you fall for a
               listing.
             </p>
             <p style={p}>
-              <span style={strong}>Forgetting the down payment could be invested.</span> That $80,000 isn&apos;t free just
+              <span style={strong}>Forgetting the down payment could be invested.</span>{" "}That $80,000 isn&apos;t free just
               because it&apos;s &quot;in the house.&quot; Counting its forgone growth is what makes the rent-vs-buy
               comparison honest.
             </p>
@@ -214,23 +214,23 @@ export default function Article() {
           <div style={{ marginBottom: 8 }}>
             <h2 style={h2}>So — should you rent or buy?</h2>
             <p style={p}>
-              <span style={strong}>Buy</span> if you&apos;re confident you&apos;ll stay <span style={strong}>past your
+              <span style={strong}>Buy</span>{" "}if you&apos;re confident you&apos;ll stay <span style={strong}>past your
               break-even</span> — often five years or more — the full cost of owning fits comfortably in your budget with
               room for maintenance, and you value the stability of a place that&apos;s yours. Over a long horizon, that
               combination usually builds real wealth and beats renting.
             </p>
-            <p style={p}>Lean toward <span style={strong}>renting</span> if any of these fits you:</p>
+            <p style={p}>Lean toward <span style={strong}>renting</span>{" "}if any of these fits you:</p>
             <p style={p}>
-              <span style={strong}>1. You might move within a few years.</span> The costs to buy and sell need time to pay
+              <span style={strong}>1. You might move within a few years.</span>{" "}The costs to buy and sell need time to pay
               off; a short stay usually favors renting, and renting keeps you free to go.
             </p>
             <p style={p}>
-              <span style={strong}>2. The numbers favor renting-and-investing where you live.</span> In pricey markets the
+              <span style={strong}>2. The numbers favor renting-and-investing where you live.</span>{" "}In pricey markets the
               break-even can stretch to 8–10+ years. If renting is meaningfully cheaper and you&apos;ll invest the
               difference, that can build more wealth than buying.
             </p>
             <p style={p}>
-              <span style={strong}>3. You&apos;re not ready for the carrying costs.</span> If the full monthly cost — plus a
+              <span style={strong}>3. You&apos;re not ready for the carrying costs.</span>{" "}If the full monthly cost — plus a
               maintenance cushion — would leave you stretched or wipe out your emergency fund, you&apos;re not being left
               behind by renting. You&apos;re avoiding becoming house-poor.
             </p>
