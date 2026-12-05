@@ -183,10 +183,10 @@ const POSTS = [
   {
     slug:'how-to-calculate-mortgage-payment',
     title:'How to Calculate Your Mortgage Payment (Step by Step)',
-    excerpt:'Learn exactly how lenders calculate your monthly mortgage payment - principal, interest, PMI, taxes, and insurance - and how to use our calculator to find the best deal.',
+    excerpt:'The mortgage payment formula worked through by hand, plus taxes, insurance and PMI, with real numbers for a $400,000 home at 20%, 10% and 3.5% down.',
     category:'Mortgage',
     categoryColor:'#2563eb',
-    readTime:'6 min',
+    readTime:'10 min',
     date:'May 1, 2026',
     related:'/mortgage',
     relatedLabel:'Mortgage Calculator',
