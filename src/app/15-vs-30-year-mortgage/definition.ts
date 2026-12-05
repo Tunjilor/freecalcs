@@ -170,7 +170,7 @@ export const fifteenThirtyDef: CalculatorDefinition<FifteenThirtyInputs, Fifteen
   ],
   relatedArticles: [
     { slug: "blog/15-year-vs-30-year-mortgage", label: "15-year vs 30-year mortgage: which is right for you?" },
-    { slug: "blog/pay-off-mortgage-early", label: "Should you pay off your mortgage early?" },
+    { slug: "blog/pay-off-mortgage-early", label: "How to pay off your mortgage early" },
   ],
 
   faqs: [

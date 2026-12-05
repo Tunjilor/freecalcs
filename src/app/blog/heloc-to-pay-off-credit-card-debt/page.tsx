@@ -262,6 +262,13 @@ export default function Article() {
             { href: "/debt-payoff", label: "Debt Payoff Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/how-big-should-emergency-fund-be", label: "How big should your emergency fund be?" },
+            { href: "/blog/should-i-refinance-to-save-200-a-month", label: "Should you refinance to save $200 a month?" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

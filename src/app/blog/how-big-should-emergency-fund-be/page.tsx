@@ -282,6 +282,14 @@ export default function Article() {
             { href: "/retirement", label: "Retirement Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/heloc-to-pay-off-credit-card-debt", label: "Should you use a HELOC to pay off credit card debt?" },
+            { href: "/blog/compound-interest-explained", label: "Compound interest explained" },
+            { href: "/blog/starting-retirement-savings-at-42", label: "Starting retirement savings at 42 — is it too late?" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

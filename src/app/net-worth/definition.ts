@@ -119,7 +119,11 @@ export const netWorthDef: CalculatorDefinition<NetWorthInputs, NetWorthResults> 
   ],
 
   related: [relatedLink("budget"), relatedLink("retirement"), relatedLink("debt-payoff"), relatedLink("emergency-fund"), relatedLink("investment-return")],
-  relatedArticles: [],
+  relatedArticles: [
+    { slug: "blog/how-big-should-emergency-fund-be", label: "How big should your emergency fund be?" },
+    { slug: "blog/compound-interest-explained", label: "Compound interest explained" },
+    { slug: "blog/starting-retirement-savings-at-42", label: "Starting retirement savings at 42 — is it too late?" },
+  ],
 
   faqs: [
     { q: "How do I calculate my net worth?", a: "Add up the current value of everything you own, including cash, investments, retirement accounts, your home and vehicles. Subtract everything you owe, such as your mortgage, car loans, student loans and credit cards. The difference is your net worth." },

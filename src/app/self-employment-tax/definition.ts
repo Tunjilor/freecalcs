@@ -109,6 +109,10 @@ export const selfEmploymentDef: CalculatorDefinition<SelfEmploymentInputs, SelfE
     relatedLink("capital-gains-tax"),
   ],
 
+  relatedArticles: [
+    { slug: "blog/2026-tax-brackets-guide", label: "2026 federal tax brackets guide" },
+  ],
+
   faqs: [
     { q: "What is self-employment tax?", a: "It's the self-employed person's version of the Social Security and Medicare (FICA) taxes that employees and employers split. As your own boss you pay both halves: 12.4% Social Security (up to the annual wage base) plus 2.9% Medicare, for 15.3% total, charged on 92.35% of your net profit. It's separate from and in addition to federal income tax." },
     { q: "Why is SE tax calculated on 92.35% of my profit?", a: "The 7.65% reduction mirrors the employer's share of FICA that an employee wouldn't pay tax on. Multiplying net profit by 0.9235 before applying the 15.3% rate keeps the self-employed roughly even with employees, who are taxed on wages after the employer's half." },

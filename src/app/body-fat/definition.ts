@@ -92,7 +92,10 @@ export const bodyFatDef: CalculatorDefinition<BodyFatInputs, BodyFatResults> = {
   ],
 
   related: [relatedLink("bmi"), relatedLink("tdee"), relatedLink("calorie-deficit"), relatedLink("age"), relatedLink("macro"), relatedLink("ideal-weight")],
-  relatedArticles: [],
+  relatedArticles: [
+    { slug: "blog/bmi-what-your-number-means", label: "BMI: what your number really means" },
+    { slug: "blog/what-is-tdee", label: "What is TDEE and how many calories should you eat?" },
+  ],
 
   faqs: [
     { q: "How accurate is the Navy body fat method?", a: "It's usually within about 3 to 4 percentage points of DEXA scans for most people, which makes it one of the best at-home methods. Accuracy depends heavily on careful, consistent measuring." },

@@ -277,6 +277,14 @@ export default function Article() {
             { href: "/savings-goal", label: "Savings Goal Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/starting-retirement-savings-at-42", label: "Starting retirement savings at 42 — is it too late?" },
+            { href: "/blog/2026-tax-brackets-guide", label: "2026 federal tax brackets guide" },
+            { href: "/blog/compound-interest-explained", label: "Compound interest explained" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

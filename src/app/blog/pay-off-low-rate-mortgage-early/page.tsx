@@ -268,6 +268,14 @@ export default function Article() {
             { href: "/retirement", label: "Retirement Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/pay-off-mortgage-early", label: "How to pay off your mortgage early" },
+            { href: "/blog/should-i-refinance-to-save-200-a-month", label: "Should you refinance to save $200 a month?" },
+            { href: "/blog/15-year-vs-30-year-mortgage", label: "15-year vs 30-year mortgage: which should you choose?" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

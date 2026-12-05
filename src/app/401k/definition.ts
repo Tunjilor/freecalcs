@@ -157,6 +157,12 @@ export const fourOhOneKDef: CalculatorDefinition<FourOhOneKInputs, FourOhOneKRes
     relatedLink("investment-return"),
     relatedLink("retirement-withdrawal"),],
 
+  relatedArticles: [
+    { slug: "blog/starting-retirement-savings-at-42", label: "Starting retirement savings at 42 — is it too late?" },
+    { slug: "blog/roth-vs-traditional-95k-income", label: "Roth or traditional at $95,000 a year?" },
+    { slug: "blog/compound-interest-explained", label: "Compound interest explained" },
+  ],
+
   faqs: [
     { q: "What is the 401(k) contribution limit for 2026?", a: "For 2026 the employee elective-deferral limit is $24,500 (up from $23,500 in 2025). If you're 50 or older you can add an $8,000 catch-up, and under SECURE 2.0, those who turn 60–63 during the year get a higher $11,250 catch-up instead. These are IRS figures from Notice 2025-67; the employer match is separate and doesn't count toward this limit." },
     { q: "What is an employer match and how does it work?", a: "Many employers contribute to your 401(k) based on what you put in — a common formula is 50% of your contributions up to 6% of salary. Contribute 6% and they add 3%; contribute less and you get proportionally less. It's part of your pay you only receive by participating, so capturing the full match is a top priority." },

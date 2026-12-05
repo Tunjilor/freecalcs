@@ -144,7 +144,10 @@ export const calorieDeficitDef: CalculatorDefinition<CalorieDeficitInputs, Calor
   ],
 
   related: [relatedLink("calorie-calculator"), relatedLink("tdee"), relatedLink("bmi"), relatedLink("body-fat"), relatedLink("macro"), relatedLink("ideal-weight")],
-  relatedArticles: [],
+  relatedArticles: [
+    { slug: "blog/what-is-tdee", label: "What is TDEE and how many calories should you eat?" },
+    { slug: "blog/bmi-what-your-number-means", label: "BMI: what your number really means" },
+  ],
 
   faqs: [
     { q: "How big should my calorie deficit be?", a: "A deficit of about 500 calories a day is a common starting point and typically leads to about a pound a week. Larger deficits work faster but are harder to sustain and increase muscle loss." },

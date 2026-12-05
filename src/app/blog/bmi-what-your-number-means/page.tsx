@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import RelatedTools from '@/components/blog/RelatedTools';
 import ArticleJsonLd from '@/components/ArticleJsonLd';
 import { ORGANIZATION } from '@/components/SiteJsonLd';
 const URL = 'https://www.freecalcs.io/blog/bmi-what-your-number-means';
@@ -89,6 +90,12 @@ export default function Article() {
 
           </div>
         </div>
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/what-is-tdee", label: "What is TDEE and how many calories should you eat?" },
+          ]}
+        />
         <div style={{display:'flex',gap:12,flexWrap:'wrap'}}>
           <a href="/blog" style={{background:'#fff',color:'#2563eb',fontSize:13,fontWeight:600,padding:'10px 20px',borderRadius:10,border:'1px solid #bfdbfe',textDecoration:'none'}}>← All Articles</a>
           <a href="/bmi" style={{background:'#2563eb',color:'#fff',fontSize:13,fontWeight:600,padding:'10px 20px',borderRadius:10,textDecoration:'none'}}>BMI Calculator</a>

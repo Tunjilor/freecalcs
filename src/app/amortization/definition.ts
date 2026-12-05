@@ -165,6 +165,7 @@ export const amortizationDef: CalculatorDefinition<AmortizationInputs, Amortizat
   relatedArticles: [
     { slug: "blog/pay-off-mortgage-early", label: "How to pay off your mortgage early" },
     { slug: "blog/15-year-vs-30-year-mortgage", label: "15-year vs 30-year mortgage" },
+    { slug: "blog/how-to-calculate-mortgage-payment", label: "How to calculate your mortgage payment" },
   ],
 
   faqs: [

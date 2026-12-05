@@ -153,6 +153,11 @@ export const debtPayoffDef: CalculatorDefinition<DebtPayoffInputs, DebtPayoffRes
     relatedLink("budget"),
     relatedLink("student-loan"),],
 
+  relatedArticles: [
+    { slug: "blog/heloc-to-pay-off-credit-card-debt", label: "Should you use a HELOC to pay off credit card debt?" },
+    { slug: "blog/how-big-should-emergency-fund-be", label: "How big should your emergency fund be?" },
+  ],
+
   faqs: [
     { q: "What's the difference between the debt snowball and debt avalanche?", a: "Both pay minimums on every debt and throw all extra money at one target. The avalanche targets the highest-APR debt first, minimizing total interest. The snowball targets the smallest balance first, giving you a quick, motivating win. Avalanche is usually cheaper; snowball is often easier to stick with." },
     { q: "Which method saves the most money?", a: "The avalanche almost always costs less interest, because it kills your highest-rate debt fastest. The gap can be small when your balances and rates are similar, and larger when a big balance also carries the highest rate. This calculator shows the exact interest for both so you can see the trade-off for your debts." },

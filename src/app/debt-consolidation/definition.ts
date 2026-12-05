@@ -151,6 +151,10 @@ export const debtConsolidationDef: CalculatorDefinition<DebtConsolidationInputs,
     relatedLink("loan-payoff"),
   ],
 
+  relatedArticles: [
+    { slug: "blog/heloc-to-pay-off-credit-card-debt", label: "Should you use a HELOC to pay off credit card debt?" },
+  ],
+
   faqs: [
     { q: "Does debt consolidation actually save money?", a: "Only if the new loan's rate — after its fee — is meaningfully lower than the blended rate of your current debts, and you don't stretch the term so far that the lower payment costs more total interest. This calculator shows both the interest and the payment change so you can tell. Sometimes consolidation lowers the payment but raises total cost." },
     { q: "What's the difference between consolidating and the snowball/avalanche method?", a: "Consolidation replaces multiple debts with one new loan, ideally at a lower rate. The snowball/avalanche methods keep your existing debts and just change the order you attack them with extra payments. Consolidation can lower your rate; the payoff methods cost nothing to start. Compare both — the debt payoff calculator handles the second approach." },

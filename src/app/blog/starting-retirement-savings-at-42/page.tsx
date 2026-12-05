@@ -283,6 +283,14 @@ export default function Article() {
             { href: "/savings-goal", label: "Savings Goal Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/roth-vs-traditional-95k-income", label: "Roth or traditional at $95,000 a year?" },
+            { href: "/blog/compound-interest-explained", label: "Compound interest explained" },
+            { href: "/blog/how-big-should-emergency-fund-be", label: "How big should your emergency fund be?" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

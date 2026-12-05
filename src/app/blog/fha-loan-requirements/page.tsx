@@ -214,6 +214,14 @@ export default function Article() {
         </p>
 
         <RelatedTools tools={[{href:'/fha-loan',label:'FHA Loan Calculator'},{href:'/debt-to-income',label:'Debt-to-Income Calculator'},{href:'/qualify',label:'Mortgage Qualifier'},{href:'/down-payment',label:'Down Payment Calculator'},{href:'/home-affordability',label:'Home Affordability Calculator'}]} />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/fha-vs-conventional-which-is-cheaper", label: "FHA vs conventional: which is cheaper?" },
+            { href: "/blog/can-i-buy-a-house-with-640-credit-score", label: "Can you buy a house with a 640 credit score?" },
+            { href: "/blog/fha-vs-conventional-vs-va-vs-usda", label: "FHA vs conventional vs VA vs USDA: all four compared" },
+          ]}
+        />
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 20 }}>
           <a href="/blog" style={{ background: '#fff', color: '#2563eb', fontSize: 13, fontWeight: 600, padding: '10px 20px', borderRadius: 10, border: '1px solid #bfdbfe', textDecoration: 'none' }}>← All Articles</a>
           <a href="/qualify" style={{ background: '#2563eb', color: '#fff', fontSize: 13, fontWeight: 600, padding: '10px 20px', borderRadius: 10, textDecoration: 'none' }}>Mortgage Qualifier</a>

@@ -189,7 +189,7 @@ export const mortgagePayoffDef: CalculatorDefinition<MortgagePayoffInputs, Mortg
     relatedLink("emergency-fund"),
   ],
   relatedArticles: [
-    { slug: "blog/pay-off-mortgage-early", label: "Should you pay off your mortgage early?" },
+    { slug: "blog/pay-off-mortgage-early", label: "How to pay off your mortgage early" },
     { slug: "blog/pay-off-low-rate-mortgage-early", label: "Paying off a low-rate mortgage early" },
     { slug: "blog/15-year-vs-30-year-mortgage", label: "15-year vs 30-year mortgage" },
   ],
