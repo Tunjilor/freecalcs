@@ -126,7 +126,7 @@ const categories = [
 ];
 
 const blogPosts = [
-  { slug: "compound-interest-explained", title: "Compound Interest: Why Einstein Called It the 8th Wonder", category: "Investing", color: "#7c3aed" },
+  { slug: "compound-interest-explained", title: "Compound Interest Explained: How Your Money Snowballs", category: "Investing", color: "#7c3aed" },
   { slug: "2026-tax-brackets-guide", title: "2026 Federal Tax Brackets: Complete Guide", category: "Taxes", color: "#ef4444" },
   { slug: "how-to-calculate-mortgage-payment", title: "How to Calculate Your Mortgage Payment", category: "Mortgage", color: "#2563eb" },
   { slug: "what-is-tdee", title: "What is TDEE and How Many Calories Should You Eat?", category: "Health", color: "#10b981" },
