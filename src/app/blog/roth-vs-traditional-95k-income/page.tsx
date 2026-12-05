@@ -98,7 +98,7 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <p style={{ fontSize: 17, color: t.color.body, lineHeight: 1.75, margin: "0 0 16px" }}>
               You&apos;re making $95,000 a year, you&apos;re putting money into a retirement account, and the form asks you
-              to pick: <span style={strong}>Roth or Traditional?</span> It sounds like a technical detail. It isn&apos;t —
+              to pick: <span style={strong}>Roth or Traditional?</span>{" "}It sounds like a technical detail. It isn&apos;t —
               over 30 years the choice can swing your after-tax retirement balance by tens of thousands of dollars.
             </p>
             <p style={p}>
@@ -129,13 +129,13 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
-              Say you contribute <span style={strong}>$7,000 a year for 30 years</span> and it grows at about 7% a year.
-              On a pre-tax basis, that builds to roughly <span style={strong}>$661,000</span> either way — same
+              Say you contribute <span style={strong}>$7,000 a year for 30 years</span>{" "}and it grows at about 7% a year.
+              On a pre-tax basis, that builds to roughly <span style={strong}>$661,000</span>{" "}either way — same
               contributions, same growth. The difference is only in what you keep after tax:
             </p>
             <p style={p}>
               <span style={strong}>Roth</span> — you already paid the 22% on the way in, so all ~$661,000 is yours:
-              effectively about <span style={strong}>$516,000</span> in today&apos;s-tax terms, and nothing more is owed.
+              effectively about <span style={strong}>$516,000</span>{" "}in today&apos;s-tax terms, and nothing more is owed.
               <br />
               <span style={strong}>Traditional</span> — you owe ordinary income tax on withdrawals. If your retirement
               rate is <span style={strong}>12%</span>, you keep about <span style={strong}>$582,000</span> — Traditional
@@ -143,7 +143,7 @@ export default function Article() {
               <span style={strong}> $450,000</span> — now Roth wins by about $66,000.
             </p>
             <p style={p}>
-              Notice what happened: at the <span style={strong}>same 22%</span> in retirement, the two are identical. Every
+              Notice what happened: at the <span style={strong}>same 22%</span>{" "}in retirement, the two are identical. Every
               dollar of difference comes from the gap between your rate now and your rate later.
             </p>
             <CalcCTA
@@ -162,15 +162,15 @@ export default function Article() {
               lower than your 22% today?</span>
             </p>
             <p style={p}>
-              <span style={strong}>Traditional wins if your future rate is lower.</span> You skip 22% now and pay, say,
-              12% later. <span style={strong}>Roth wins if your future rate is higher.</span> You lock in 22% now and pay
+              <span style={strong}>Traditional wins if your future rate is lower.</span>{" "}You skip 22% now and pay, say,
+              12% later. <span style={strong}>Roth wins if your future rate is higher.</span>{" "}You lock in 22% now and pay
               nothing later, even if rates have climbed. And if the rate is the same, it&apos;s a wash.
             </p>
             <p style={p}>
               Here&apos;s the honest part nobody can escape: <span style={strong}>no one knows future tax rates for
-              certain.</span> Your own income in retirement is a guess, and where Congress sets rates in 30 years is
+              certain.</span>{" "}Your own income in retirement is a guess, and where Congress sets rates in 30 years is
               anyone&apos;s. That uncertainty isn&apos;t a reason to freeze — it&apos;s the exact reason many people
-              <span style={strong}> split</span> their contributions, putting some in each so they&apos;re hedged no matter
+              <span style={strong}> split</span>{" "}their contributions, putting some in each so they&apos;re hedged no matter
               which way rates go.
             </p>
           </div>
@@ -182,7 +182,7 @@ export default function Article() {
               Before you agonize over Roth vs Traditional, make sure you&apos;re getting your full employer match — that
               decision dwarfs this one. A match is an instant 50–100% return that no tax-treatment choice can beat. If
               your plan matches, contribute at least enough to capture all of it first; the{" "}
-              <a href="/401k" style={inlineLink}>401(k) calculator</a> shows exactly how much the match adds over time.
+              <a href="/401k" style={inlineLink}>401(k) calculator</a>{" "}shows exactly how much the match adds over time.
             </p>
             <p style={p}>
               One wrinkle worth knowing: the <span style={strong}>match itself has traditionally been pre-tax</span>, even
@@ -195,19 +195,19 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes people make</h2>
             <p style={p}>
-              <span style={strong}>Assuming you&apos;ll automatically be in a lower bracket.</span> It&apos;s the default
+              <span style={strong}>Assuming you&apos;ll automatically be in a lower bracket.</span>{" "}It&apos;s the default
               belief, but it&apos;s not guaranteed. A healthy 401(k) balance throws off large taxable withdrawals, Social
               Security is partly taxable, and you lose the deductions that shelter income while you&apos;re working — plenty
               of retirees stay at 22% or move up. If &quot;lower later&quot; is just a hope, Roth is the safer bet.
             </p>
             <p style={p}>
-              <span style={strong}>Forgetting that Roth has no required minimum distributions.</span> Traditional accounts
+              <span style={strong}>Forgetting that Roth has no required minimum distributions.</span>{" "}Traditional accounts
               force you to start withdrawing (and paying tax) in your 70s, whether you need the money or not. Roth IRAs
               don&apos;t — so the money can keep growing tax-free and pass to heirs more cleanly. That flexibility is real
               value the pure rate math doesn&apos;t capture.
             </p>
             <p style={p}>
-              <span style={strong}>Over-thinking it while under-saving.</span> The single biggest driver of your
+              <span style={strong}>Over-thinking it while under-saving.</span>{" "}The single biggest driver of your
               retirement is how much you contribute, not whether it&apos;s Roth or Traditional. Getting the full match and
               raising your contribution rate matters more than nailing the tax bucket perfectly.
             </p>
@@ -224,17 +224,17 @@ export default function Article() {
             </p>
             <p style={p}>But lean Traditional instead if any of these fits you:</p>
             <p style={p}>
-              <span style={strong}>1. You have good reason to expect a clearly lower rate in retirement.</span> You plan
+              <span style={strong}>1. You have good reason to expect a clearly lower rate in retirement.</span>{" "}You plan
               to retire early before Social Security and large withdrawals kick in, you&apos;ll move to a no-income-tax
               state, or you expect to spend well below your current income. Skipping 22% now to pay 12% later is a real win.
             </p>
             <p style={p}>
-              <span style={strong}>2. You need the deduction to afford to save at all.</span> If the tax break on a
+              <span style={strong}>2. You need the deduction to afford to save at all.</span>{" "}If the tax break on a
               Traditional contribution is what lets you put money in — or lets you contribute more — the higher balance can
               outweigh the tax-treatment question. Saving more in Traditional beats saving less in Roth.
             </p>
             <p style={p}>
-              <span style={strong}>3. You&apos;re genuinely unsure — so hedge.</span> That&apos;s not indecision,
+              <span style={strong}>3. You&apos;re genuinely unsure — so hedge.</span>{" "}That&apos;s not indecision,
               it&apos;s honest. Splitting your contributions between Roth and Traditional gives you both tax-free and
               tax-deferred money in retirement, and the flexibility to manage your taxable income year to year.
             </p>

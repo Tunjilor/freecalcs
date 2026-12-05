@@ -182,7 +182,7 @@ export default function Article() {
             credit is strong (700+) and you can put down 5% or more, compare it against a conventional loan, since you may
             pay less and be able to cancel mortgage insurance. And if you&apos;re a veteran or buying rurally, check VA
             and USDA too — our{' '}
-            <a href="/blog/fha-vs-conventional-vs-va-vs-usda" style={linkStyle}>full four-loan comparison</a> lays them
+            <a href="/blog/fha-vs-conventional-vs-va-vs-usda" style={linkStyle}>full four-loan comparison</a>{" "}lays them
             all out.
           </p>
         </section>

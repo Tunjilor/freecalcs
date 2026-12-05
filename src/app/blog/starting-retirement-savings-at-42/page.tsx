@@ -103,7 +103,7 @@ export default function Article() {
             </p>
             <p style={p}>
               Here&apos;s the truth, and it&apos;s neither a pep talk nor a sentence: <span style={strong}>you are not too
-              late — but you are behind, and closing the gap takes more than it would have at 25.</span> Both halves of
+              late — but you are behind, and closing the gap takes more than it would have at 25.</span>{" "}Both halves of
               that matter. Let&apos;s look calmly at what starting now actually builds, and what it&apos;ll take.
             </p>
           </div>
@@ -119,7 +119,7 @@ export default function Article() {
             </p>
             <p style={p}>
               So the useful question isn&apos;t the anxious one — <span style={strong}>&quot;am I too late?&quot;</span> —
-              it&apos;s a practical one: <span style={strong}>&quot;what savings rate closes the gap?&quot;</span> That
+              it&apos;s a practical one: <span style={strong}>&quot;what savings rate closes the gap?&quot;</span>{" "}That
               reframe matters, because the first question has no action attached to it and the second one does.
             </p>
           </div>
@@ -128,21 +128,21 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
-              Start at 42 with $0 and contribute <span style={strong}>$1,000 a month</span> at a 7% average return.
+              Start at 42 with $0 and contribute <span style={strong}>$1,000 a month</span>{" "}at a 7% average return.
               By 65 that grows to roughly <span style={strong}>$680,000</span>. Stretch to <span style={strong}>$1,500 a
-              month</span> and you&apos;re near <span style={strong}>$1 million</span>. Those are real, meaningful
+              month</span>{" "}and you&apos;re near <span style={strong}>$1 million</span>. Those are real, meaningful
               retirement balances built entirely from a standing start in your 40s.
             </p>
             <p style={p}>
-              Now the honest part. A 25-year-old saving just <span style={strong}>$500 a month</span> lands near
-              <span style={strong}> $1.3 million</span> by 65 — for half the monthly amount — because their money compounds
+              Now the honest part. A 25-year-old saving just <span style={strong}>$500 a month</span>{" "}lands near
+              <span style={strong}> $1.3 million</span>{" "}by 65 — for half the monthly amount — because their money compounds
               for 40 years instead of 23. To reach that same figure starting at 42, you&apos;d need to save roughly
               <span style={strong}> $1,900 a month</span>. That gap is the real cost of the lost years, and it&apos;s why
               &quot;just start, you&apos;ll be fine&quot; is only half true. You can catch up — but the monthly number is
               genuinely higher.
             </p>
             <p style={p}>
-              You also have levers beyond the monthly amount. <span style={strong}>Working to 67 instead of 65</span> takes
+              You also have levers beyond the monthly amount. <span style={strong}>Working to 67 instead of 65</span>{" "}takes
               that $1,000-a-month plan from about $680,000 to roughly <span style={strong}>$810,000</span> — two extra years
               of compounding and contributions, minus two years you have to fund. It&apos;s one of the strongest tools a
               late starter has.
@@ -160,7 +160,7 @@ export default function Article() {
             <h2 style={h2}>The tailwind built for late starters</h2>
             <p style={p}>
               The tax code actually helps here. Once you turn <span style={strong}>50</span>, catch-up contributions let
-              you shelter more: for 2026, on top of the <span style={strong}>$24,500</span> standard 401(k) limit, those 50
+              you shelter more: for 2026, on top of the <span style={strong}>$24,500</span>{" "}standard 401(k) limit, those 50
               and older can add another <span style={strong}>$8,000</span> — a $32,500 total — and ages 60–63 get an even
               bigger catch-up of <span style={strong}>$11,250</span>. These exist specifically so later starters can
               accelerate in their highest-earning years.
@@ -168,7 +168,7 @@ export default function Article() {
             <p style={p}>
               And before any of that: if your employer offers a <span style={strong}>401(k) match</span>, capture it in
               full first — it&apos;s an instant 50–100% return that does more to close your gap than any other single move.
-              The <a href="/401k" style={inlineLink}>401(k) calculator</a> shows what the match and catch-up limits add over
+              The <a href="/401k" style={inlineLink}>401(k) calculator</a>{" "}shows what the match and catch-up limits add over
               your remaining working years.
             </p>
           </div>
@@ -194,22 +194,22 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes at this stage</h2>
             <p style={p}>
-              <span style={strong}>Assuming it&apos;s hopeless and not starting.</span> This is the only truly costly
+              <span style={strong}>Assuming it&apos;s hopeless and not starting.</span>{" "}This is the only truly costly
               mistake here. Every year you wait removes one of your remaining compounding years — the most valuable thing
               you have. Starting imperfectly today beats a perfect plan next year.
             </p>
             <p style={p}>
-              <span style={strong}>Being too conservative out of fear.</span> With a 20-plus-year horizon, keeping
+              <span style={strong}>Being too conservative out of fear.</span>{" "}With a 20-plus-year horizon, keeping
               everything in cash or bonds because the market feels scary leaves growth on the table you can&apos;t afford to
               skip. You still have time to ride out volatility.
             </p>
             <p style={p}>
-              <span style={strong}>Leaving the employer match on the table.</span> Passing up free matching money while
+              <span style={strong}>Leaving the employer match on the table.</span>{" "}Passing up free matching money while
               worrying about being behind is self-defeating — it&apos;s the highest-return dollar you can save. And once
               you&apos;re 50, not using catch-up contributions wastes a tool built for exactly your situation.
             </p>
             <p style={p}>
-              <span style={strong}>Trying to catch up with risky bets.</span> Anxiety pushes people toward hot stocks,
+              <span style={strong}>Trying to catch up with risky bets.</span>{" "}Anxiety pushes people toward hot stocks,
               crypto, or options to &quot;make up for lost time fast.&quot; That&apos;s how late starters turn a recoverable
               position into a real loss. Save more and stay sensibly invested — don&apos;t gamble the years you have left.
             </p>
@@ -227,15 +227,15 @@ export default function Article() {
             </p>
             <p style={p}>But if the full monthly number is out of reach right now, you are still far from stuck:</p>
             <p style={p}>
-              <span style={strong}>1. Work a couple of years longer.</span> Retiring at 67 instead of 65 dramatically
+              <span style={strong}>1. Work a couple of years longer.</span>{" "}Retiring at 67 instead of 65 dramatically
               improves the math and shortens what you have to fund. It&apos;s a lever, not a defeat.
             </p>
             <p style={p}>
-              <span style={strong}>2. Right-size the target.</span> A modestly smaller retirement — a paid-off home, lower
+              <span style={strong}>2. Right-size the target.</span>{" "}A modestly smaller retirement — a paid-off home, lower
               expenses, part-time work early on — can be entirely comfortable and asks less of your savings rate.
             </p>
             <p style={p}>
-              <span style={strong}>3. Prioritize the highest-return moves first.</span> Full employer match, then
+              <span style={strong}>3. Prioritize the highest-return moves first.</span>{" "}Full employer match, then
               high-interest debt, then catch-up contributions. Do those and you&apos;ll be startled how much ground you make
               up, even if you can&apos;t hit an ideal number every month.
             </p>

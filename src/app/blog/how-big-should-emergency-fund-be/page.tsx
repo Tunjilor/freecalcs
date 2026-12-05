@@ -102,7 +102,7 @@ export default function Article() {
             <p style={p}>
               The honest answer is that the right size is genuinely personal, and there&apos;s a simple way to pin it down.
               Two things make the number clearer than the rule of thumb suggests — and one of them usually makes it
-              <span style={strong}> smaller</span> than you fear. Let&apos;s work through it.
+              <span style={strong}> smaller</span>{" "}than you fear. Let&apos;s work through it.
             </p>
           </div>
 
@@ -111,12 +111,12 @@ export default function Article() {
             <h2 style={h2}>First: it covers essentials, not your whole life</h2>
             <p style={p}>
               This is the part most people get wrong, and it&apos;s good news. An emergency fund is sized on your
-              <span style={strong}> essential</span> monthly expenses — the things you&apos;d still have to pay if your
+              <span style={strong}> essential</span>{" "}monthly expenses — the things you&apos;d still have to pay if your
               income stopped tomorrow: <span style={strong}>rent or mortgage, utilities, groceries, insurance,
               transportation to work, and minimum debt payments</span>.
             </p>
             <p style={p}>
-              It is <span style={strong}>not</span> sized on your full lifestyle. Dining out, vacations, streaming
+              It is <span style={strong}>not</span>{" "}sized on your full lifestyle. Dining out, vacations, streaming
               subscriptions, new clothes, the gym you could pause — in a real emergency, those get cut. So when you picture
               &quot;six months of everything I spend,&quot; you&apos;re overestimating. The fund only has to cover the
               bills that don&apos;t stop, which is often meaningfully less than your total spending.
@@ -131,18 +131,18 @@ export default function Article() {
               factors move you along the scale:
             </p>
             <p style={p}>
-              <span style={strong}>Income stability.</span> Two stable W-2 salaries in a household? You can lean toward the
+              <span style={strong}>Income stability.</span>{" "}Two stable W-2 salaries in a household? You can lean toward the
               low end — if one income pauses, the other cushions it. A single earner, or income that&apos;s variable,
               commission-based, seasonal, or self-employed? Lean higher — you have less to fall back on and less predictable
               cash flow.
             </p>
             <p style={p}>
-              <span style={strong}>Dependents.</span> The more people who rely on your income — kids, a non-working
+              <span style={strong}>Dependents.</span>{" "}The more people who rely on your income — kids, a non-working
               partner, aging parents — the bigger the cushion should be, because more is riding on it and the stakes of
               running out are higher.
             </p>
             <p style={p}>
-              <span style={strong}>How replaceable your income is.</span> If your skills are in demand and you could land a
+              <span style={strong}>How replaceable your income is.</span>{" "}If your skills are in demand and you could land a
               new role in a few weeks, a smaller fund bridges the gap. If your field is niche or hiring is slow, assume a
               longer search and save more. High fixed obligations (a big mortgage, medical costs) push the number up too.
             </p>
@@ -152,11 +152,11 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
-              Say your <span style={strong}>essential</span> expenses come to about <span style={strong}>$4,000 a
-              month</span>. Then three months is <span style={strong}>$12,000</span> and six months is
+              Say your <span style={strong}>essential</span>{" "}expenses come to about <span style={strong}>$4,000 a
+              month</span>. Then three months is <span style={strong}>$12,000</span>{" "}and six months is
               <span style={strong}> $24,000</span>. That&apos;s your range — now place yourself on it. Stable dual income,
               no dependents, marketable skills? Aim near <span style={strong}>$12,000</span>. Single or self-employed
-              income, or people depending on you? Aim for <span style={strong}>$24,000</span> or a bit more.
+              income, or people depending on you? Aim for <span style={strong}>$24,000</span>{" "}or a bit more.
             </p>
             <p style={p}>
               Once you have a target, the useful question becomes: how much do I set aside each month, and how long until
@@ -181,10 +181,10 @@ export default function Article() {
               that money sits beyond what you need is growth you&apos;re giving up.
             </p>
             <p style={p}>
-              <span style={strong}>Sequence matters more than size.</span> A sensible order for most people: build a small
-              <span style={strong}> starter buffer</span> (around $1,000) first, then capture any{" "}
-              <span style={strong}>employer 401(k) match</span> (free money you can&apos;t beat), then kill{" "}
-              <span style={strong}>high-interest debt</span> (a 22% card outruns any savings rate), then finish building the
+              <span style={strong}>Sequence matters more than size.</span>{" "}A sensible order for most people: build a small
+              <span style={strong}> starter buffer</span>{" "}(around $1,000) first, then capture any{" "}
+              <span style={strong}>employer 401(k) match</span>{" "}(free money you can&apos;t beat), then kill{" "}
+              <span style={strong}>high-interest debt</span>{" "}(a 22% card outruns any savings rate), then finish building the
               full fund, and only then push extra dollars into investing. Racing to a six-month fund while ignoring the
               match or carrying credit-card debt is the wrong order.
             </p>
@@ -199,21 +199,21 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes</h2>
             <p style={p}>
-              <span style={strong}>Sizing it on lifestyle instead of essentials.</span> Using your total spending inflates
+              <span style={strong}>Sizing it on lifestyle instead of essentials.</span>{" "}Using your total spending inflates
               the target and can leave you over-saving. Base it on the bills that wouldn&apos;t stop.
             </p>
             <p style={p}>
-              <span style={strong}>Keeping it in the wrong account.</span> Left in checking it earns nothing; invested in
+              <span style={strong}>Keeping it in the wrong account.</span>{" "}Left in checking it earns nothing; invested in
               stocks it can drop right when you need it. High-yield savings is the sweet spot: safe, liquid, and earning a
               little.
             </p>
             <p style={p}>
-              <span style={strong}>Building it in the wrong order.</span> Fully funding six months before capturing your
+              <span style={strong}>Building it in the wrong order.</span>{" "}Fully funding six months before capturing your
               employer match or clearing high-interest debt costs you more than the fund protects. Starter buffer, then
               match, then high-rate debt, then finish the fund.
             </p>
             <p style={p}>
-              <span style={strong}>Never starting because the number feels huge.</span> $24,000 is paralyzing; $1,000 is
+              <span style={strong}>Never starting because the number feels huge.</span>{" "}$24,000 is paralyzing; $1,000 is
               not. Start with a small starter buffer, automate a monthly amount, and let it build. A partly-funded emergency
               fund beats a perfect plan you never begin.
             </p>
@@ -223,16 +223,16 @@ export default function Article() {
           <div style={{ marginBottom: 8 }}>
             <h2 style={h2}>So — how big should yours be?</h2>
             <p style={p}>
-              Start by finding your <span style={strong}>essential</span> monthly expenses, then place yourself on the
+              Start by finding your <span style={strong}>essential</span>{" "}monthly expenses, then place yourself on the
               scale rather than defaulting to a round number.
             </p>
             <p style={p}>
-              <span style={strong}>Aim toward three months</span> if you have stable, dual household income, few or no
+              <span style={strong}>Aim toward three months</span>{" "}if you have stable, dual household income, few or no
               dependents, marketable skills you could redeploy quickly, and manageable fixed costs. Your income is unlikely
               to fully stop, and you could recover fast — a leaner fund does the job and frees money for other goals.
             </p>
             <p style={p}>
-              <span style={strong}>Aim for six months or more</span> if you&apos;re a single earner, self-employed, or have
+              <span style={strong}>Aim for six months or more</span>{" "}if you&apos;re a single earner, self-employed, or have
               variable, commission, or seasonal income; if people depend on you; or if your role would take a while to
               replace. When a gap could be long and the stakes are higher, the bigger cushion is worth the idle cash.
             </p>

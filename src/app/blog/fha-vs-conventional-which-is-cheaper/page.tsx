@@ -118,7 +118,7 @@ export default function Article() {
               That framing — FHA for bad credit, conventional for everyone else — is the lazy take. It treats a cost
               question as a status question. The useful version is narrower:{" "}
               <span style={strong}>which one takes less money from you, over the years you&apos;ll actually own this
-              home?</span> That has a real answer, and it isn&apos;t the same answer for everyone.
+              home?</span>{" "}That has a real answer, and it isn&apos;t the same answer for everyone.
             </p>
             <p style={p}>
               This article is about FHA versus conventional only. If you might also qualify for a VA or USDA loan, those
@@ -138,7 +138,7 @@ export default function Article() {
               base rates. Two differences do nearly all the work.
             </p>
             <p style={p}>
-              <span style={strong}>1. How each one prices your credit score.</span> Conventional loans price risk
+              <span style={strong}>1. How each one prices your credit score.</span>{" "}Conventional loans price risk
               aggressively: your score moves both your interest rate and, more sharply, your PMI. Fair credit makes
               conventional expensive; strong credit makes it cheap. FHA is far flatter — it was built for borrowers the
               conventional market treats harshly, and it mostly doesn&apos;t punish a mediocre score. This is the real
@@ -146,7 +146,7 @@ export default function Article() {
               the whole story.
             </p>
             <p style={p}>
-              <span style={strong}>2. How each one handles mortgage insurance — and this is the crux.</span> Put down less
+              <span style={strong}>2. How each one handles mortgage insurance — and this is the crux.</span>{" "}Put down less
               than 20% and both loans charge you insurance that protects the lender, not you. But they behave completely
               differently over time, and that difference is worth more than everything else in this comparison combined.
             </p>
@@ -156,21 +156,21 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>The mortgage insurance mechanics, plainly</h2>
             <p style={p}>
-              <span style={strong}>FHA charges twice.</span> There&apos;s an upfront premium of{" "}
+              <span style={strong}>FHA charges twice.</span>{" "}There&apos;s an upfront premium of{" "}
               <span style={strong}>1.75% of the loan</span>, due at closing and usually rolled into the balance — so you
               don&apos;t feel it, you just owe it. Then there&apos;s an annual premium, around{" "}
-              <span style={strong}>0.55%</span> for a typical 30-year loan at the minimum down payment, split across your
+              <span style={strong}>0.55%</span>{" "}for a typical 30-year loan at the minimum down payment, split across your
               monthly payments.
             </p>
             <p style={p}>
               Here is the detail that decides this whole article:{" "}
-              <span style={strong}>with less than 10% down, FHA&apos;s annual premium lasts the life of the loan.</span> It
+              <span style={strong}>with less than 10% down, FHA&apos;s annual premium lasts the life of the loan.</span>{" "}It
               does not fall off at 20% equity. It does not fall off at 50% equity. You can own 90% of your house outright
               and still be paying insurance on the lender&apos;s risk. With 10% or more down, it drops off after 11 years.
               Below that, the only exits are selling or refinancing out of FHA entirely.
             </p>
             <p style={p}>
-              <span style={strong}>Conventional PMI charges once, and then stops.</span> No upfront premium. The monthly
+              <span style={strong}>Conventional PMI charges once, and then stops.</span>{" "}No upfront premium. The monthly
               cost scales hard with your credit score — it can be brutal at fair credit and modest at strong credit — but
               it is <span style={strong}>cancellable</span>. You can request removal at roughly 20% equity, and by law it
               terminates automatically at 22% equity based on your original purchase price.
@@ -178,7 +178,7 @@ export default function Article() {
             <p style={p}>
               So the shape of the trade is: FHA charges you less per month when your credit is fair, but charges you
               forever. Conventional may charge you more per month at first, but has an end date.{" "}
-              <a href="/down-payment" style={inlineLink}>Reaching 20% equity</a> is what turns that end date from theory
+              <a href="/down-payment" style={inlineLink}>Reaching 20% equity</a>{" "}is what turns that end date from theory
               into money in your pocket, which is why how fast you get there matters as much as where you start.
             </p>
           </div>
@@ -187,20 +187,20 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>The same buyer, both loans, real numbers</h2>
             <p style={p}>
-              Take a <span style={strong}>$300,000 home</span> and a buyer with <span style={strong}>fair credit —
+              Take a <span style={strong}>$300,000 home</span>{" "}and a buyer with <span style={strong}>fair credit —
               call it around 660</span> — comparing FHA at its 3.5% minimum against conventional at 5% down. Figures below
               are illustrative: rates and PMI vary by lender, by day, and by the fine detail of your file. The shape of the
               result is what to take away, not the exact dollars.
             </p>
             <div style={noteBox}>
               <p style={{ ...rowLabel, marginBottom: 10 }}>
-                <span style={strong}>FHA, 3.5% down.</span> $10,500 down. Base loan $289,500, plus the 1.75% upfront
+                <span style={strong}>FHA, 3.5% down.</span>{" "}$10,500 down. Base loan $289,500, plus the 1.75% upfront
                 premium ($5,066) rolled in — so you actually owe <span style={strong}>$294,566</span>. At an illustrative
                 6.25%, principal and interest run about <span style={strong}>$1,814</span>, and the 0.55% annual MIP adds
                 about <span style={strong}>$135</span>. Total: <span style={strong}>~$1,949 a month.</span>
               </p>
               <p style={rowLabel}>
-                <span style={strong}>Conventional, 5% down.</span> $15,000 down. Loan{" "}
+                <span style={strong}>Conventional, 5% down.</span>{" "}$15,000 down. Loan{" "}
                 <span style={strong}>$285,000</span>, no upfront premium. At an illustrative 6.5% — fair credit prices
                 higher — principal and interest run about <span style={strong}>$1,801</span>, and PMI at roughly 1.10% for
                 that score adds about <span style={strong}>$261</span>. Total:{" "}
@@ -208,7 +208,7 @@ export default function Article() {
               </p>
             </div>
             <p style={p}>
-              So FHA starts <span style={strong}>$114 a month cheaper</span> and asks for $4,500 less cash at closing. If
+              So FHA starts <span style={strong}>$114 a month cheaper</span>{" "}and asks for $4,500 less cash at closing. If
               the decision ended at the closing table, FHA would win it clean — and for a buyer with fair credit and
               limited savings, that is not a small thing. It&apos;s the difference between buying this year and buying
               later.
@@ -219,8 +219,8 @@ export default function Article() {
               borrower&apos;s premium keeps going for thirty years. It does shrink slowly, because it&apos;s charged
               against a falling balance: about $135 at the start, roughly $114 by year ten, around $74 by year twenty. But
               it never stops. Around the ten-year mark the FHA payment is still about{" "}
-              <span style={strong}>$1,927</span> against conventional&apos;s $1,801 — so conventional flips from{" "}
-              <span style={strong}>$114 a month more expensive</span> to roughly{" "}
+              <span style={strong}>$1,927</span>{" "}against conventional&apos;s $1,801 — so conventional flips from{" "}
+              <span style={strong}>$114 a month more expensive</span>{" "}to roughly{" "}
               <span style={strong}>$125 a month cheaper</span>, and stays cheaper for the rest of the loan.
             </p>
             <CalcCTA
@@ -240,7 +240,7 @@ export default function Article() {
               <span style={strong}>original purchase price</span>, so paying a 95% loan-to-value mortgage down to 20%
               equity <span style={strong}>on scheduled payments alone</span> — no help from rising home prices — takes
               roughly <span style={strong}>ten and a half years</span>. Over that decade the conventional borrower has
-              paid about <span style={strong}>$13,000 more</span> than the FHA borrower. Clawing that back at ~$125 a
+              paid about <span style={strong}>$13,000 more</span>{" "}than the FHA borrower. Clawing that back at ~$125 a
               month takes <span style={strong}>another ten years</span>. On that path, conventional doesn&apos;t actually
               pull ahead until somewhere around <span style={strong}>year twenty</span>.
             </p>
@@ -253,7 +253,7 @@ export default function Article() {
             <p style={p}>
               Rising home prices change it substantially, though. Equity comes from the home&apos;s value as much as your
               balance, and servicers will generally consider cancelling PMI against a{" "}
-              <span style={strong}>current appraised value</span> once the loan has some age on it. With modest
+              <span style={strong}>current appraised value</span>{" "}once the loan has some age on it. With modest
               appreciation, that same borrower reaches the threshold nearer <span style={strong}>year five</span> — which
               pulls the crossover all the way in to about <span style={strong}>year nine</span>. Same two loans, same
               buyer; the market decided it.
@@ -262,7 +262,7 @@ export default function Article() {
               The catch is that this faster path isn&apos;t automatic or guaranteed: it takes an appraisal you pay for, a
               servicer who agrees, and a market that cooperated. The ten-year timeline is what you&apos;re entitled to by
               law. The five-year one is what you might get.{" "}
-              <a href="/down-payment" style={inlineLink}>How much you put down</a> is the lever you actually control —
+              <a href="/down-payment" style={inlineLink}>How much you put down</a>{" "}is the lever you actually control —
               every extra percent shortens that road.
             </p>
             <p style={p}>
@@ -322,7 +322,7 @@ export default function Article() {
             </p>
             <p style={p}>
               The tension is that those two truths point at different buyers, and nobody can tell you which one you are
-              without your numbers. <span style={strong}>Three inputs decide it, and they interact:</span> your credit
+              without your numbers. <span style={strong}>Three inputs decide it, and they interact:</span>{" "}your credit
               score sets the starting gap, your down payment sets how fast the gap closes, and your time horizon sets
               whether the closing ever happens while you still own the house. Strong credit points to conventional almost
               regardless. Fair credit plus a short stay points to FHA almost regardless. Fair credit plus a long stay is a
@@ -331,7 +331,7 @@ export default function Article() {
             <p style={p}>
               Which is why you should be suspicious of any clean cutoff — including the ones you&apos;ll see written
               confidently elsewhere. <span style={strong}>There is no score above which conventional wins and below which
-              FHA does.</span> A 660 buyer staying twenty years and a 700 buyer staying four should choose differently, and
+              FHA does.</span>{" "}A 660 buyer staying twenty years and a 700 buyer staying four should choose differently, and
               a single number can&apos;t express that. Credit score is one lever of three, not the verdict.
             </p>
           </div>
@@ -340,34 +340,34 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes</h2>
             <p style={p}>
-              <span style={strong}>Taking FHA for the low down payment without knowing the MIP is permanent.</span> This is
+              <span style={strong}>Taking FHA for the low down payment without knowing the MIP is permanent.</span>{" "}This is
               the expensive one. The 3.5% gets you in the door, and years later you discover the insurance has no exit —
               you assumed it worked like PMI, and nobody corrected you. If you go FHA with less than 10% down, do it
               knowing that premium is a permanent fixture unless you refinance out.
             </p>
             <p style={p}>
-              <span style={strong}>Assuming conventional is out of reach at fair credit.</span> Conventional starts around
+              <span style={strong}>Assuming conventional is out of reach at fair credit.</span>{" "}Conventional starts around
               620, not 700. It may well cost more than FHA at 640 — but &quot;more expensive&quot; and
               &quot;unavailable&quot; are different things, and you can&apos;t compare an option you never priced. Get the
               quote even if you expect not to like it.
             </p>
             <p style={p}>
-              <span style={strong}>Comparing the two payments and stopping there.</span> The monthly quote makes FHA look
+              <span style={strong}>Comparing the two payments and stopping there.</span>{" "}The monthly quote makes FHA look
               like the winner at fair credit, and for a short stay it is. But that number says nothing about the swing
               waiting on the other side of cancellation, when the same two loans trade places. A comparison that ignores
               what happens at year ten isn&apos;t a comparison — it&apos;s a snapshot.
             </p>
             <p style={p}>
-              <span style={strong}>Not shopping both, at more than one lender.</span> Lenders price these programs
+              <span style={strong}>Not shopping both, at more than one lender.</span>{" "}Lenders price these programs
               differently and weight credit differently, so the FHA-versus-conventional gap is partly a fact about your
               file and partly a fact about who you asked. Two real quotes for both programs from two lenders will teach you
               more than any article, including this one.
             </p>
             <p style={p}>
-              <span style={strong}>Banking on &quot;FHA now, refinance later.&quot;</span> It&apos;s a sound plan and it
-              often works — <a href="/blog/fha-loan-requirements" style={inlineLink}>FHA&apos;s requirements</a> make it an
+              <span style={strong}>Banking on &quot;FHA now, refinance later.&quot;</span>{" "}It&apos;s a sound plan and it
+              often works — <a href="/blog/fha-loan-requirements" style={inlineLink}>FHA&apos;s requirements</a>{" "}make it an
               easy place to start. But it assumes future rates, future credit, and future income all cooperate. If the FHA
-              loan only makes sense <span style={strong}>because</span> you&apos;ll refinance out of it, you&apos;re
+              loan only makes sense <span style={strong}>because</span>{" "}you&apos;ll refinance out of it, you&apos;re
               choosing a loan you can&apos;t afford to keep.
             </p>
           </div>
@@ -376,7 +376,7 @@ export default function Article() {
           <div style={{ marginBottom: 8 }}>
             <h2 style={h2}>So — which should you choose?</h2>
             <p style={p}>
-              <span style={strong}>Lean FHA</span> if your credit is fair or low and that&apos;s not changing before you
+              <span style={strong}>Lean FHA</span>{" "}if your credit is fair or low and that&apos;s not changing before you
               buy; if the smaller down payment is what makes the purchase possible now rather than in three years; or if
               you have real reason to think you&apos;ll move within roughly eight years. In those cases FHA is very
               likely the cheaper loan for the time you&apos;ll hold it — not a compromise, the correct answer. If you go
@@ -384,18 +384,18 @@ export default function Article() {
               into an 11-year one</span>, which is the single best value in the FHA program.
             </p>
             <p style={p}>
-              <span style={strong}>Lean conventional</span> if any of these fits:
+              <span style={strong}>Lean conventional</span>{" "}if any of these fits:
             </p>
             <p style={p}>
-              <span style={strong}>1. Your credit is decent — mid-700s or better.</span> Then it isn&apos;t a trade-off at
+              <span style={strong}>1. Your credit is decent — mid-700s or better.</span>{" "}Then it isn&apos;t a trade-off at
               all. Conventional is likely cheaper on day one and cheaper again once PMI cancels. Take it.
             </p>
             <p style={p}>
-              <span style={strong}>2. You can reach 20% down, or you&apos;re close.</span> No PMI at all removes the only
+              <span style={strong}>2. You can reach 20% down, or you&apos;re close.</span>{" "}No PMI at all removes the only
               real argument for FHA, and the comparison stops being interesting.
             </p>
             <p style={p}>
-              <span style={strong}>3. You&apos;ll plausibly stay past the crossover.</span> If this is the house you
+              <span style={strong}>3. You&apos;ll plausibly stay past the crossover.</span>{" "}If this is the house you
               intend to be in for ten or fifteen years, cancellable insurance is worth paying more for early — even at
               fair credit, even though it stings at first.
             </p>

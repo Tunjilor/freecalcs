@@ -109,13 +109,13 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Guaranteed vs. expected — the whole ballgame</h2>
             <p style={p}>
-              Every extra dollar you put toward principal earns you a <span style={strong}>guaranteed</span> return equal to
+              Every extra dollar you put toward principal earns you a <span style={strong}>guaranteed</span>{" "}return equal to
               your mortgage rate. On a 3% loan, extra principal is a risk-free 3% — you can&apos;t lose it, and it&apos;s
               certain. That certainty is the real appeal of paying a mortgage down.
             </p>
             <p style={p}>
               The alternative is investing that same money. Over long periods a diversified stock portfolio has returned
-              around 7% a year on average — <span style={strong}>more</span> than 3%, but <span style={strong}>uncertain</span>.
+              around 7% a year on average — <span style={strong}>more</span>{" "}than 3%, but <span style={strong}>uncertain</span>.
               That 7% is a historical average, not a promise; markets can be flat or down for years at a stretch. So the
               comparison isn&apos;t &quot;3% vs 7%.&quot; It&apos;s <span style={strong}>a guaranteed 3% versus a probably-higher
               return that comes with real risk</span> — and staying liquid instead of locking the money in your walls.
@@ -127,8 +127,8 @@ export default function Article() {
             <h2 style={h2}>The math, with real numbers</h2>
             <p style={p}>
               Say you owe <span style={strong}>$300,000 at 3% on a 30-year mortgage</span> — that&apos;s a payment of about
-              $1,265 a month, and roughly <span style={strong}>$155,000 in total interest</span> if you run the full term.
-              Now add <span style={strong}>$200 a month</span> to principal.
+              $1,265 a month, and roughly <span style={strong}>$155,000 in total interest</span>{" "}if you run the full term.
+              Now add <span style={strong}>$200 a month</span>{" "}to principal.
             </p>
             <p style={p}>
               The guaranteed side: those extra payments clear the loan in about <span style={strong}>24 years instead of
@@ -142,8 +142,8 @@ export default function Article() {
               cta="Open the mortgage payoff calculator"
             />
             <p style={p}>
-              Now the other side. That same <span style={strong}>$200 a month invested at 7%</span> could grow to about
-              <span style={strong}> $149,000</span> over those 24 years — and closer to <span style={strong}>$244,000</span>{" "}
+              Now the other side. That same <span style={strong}>$200 a month invested at 7%</span>{" "}could grow to about
+              <span style={strong}> $149,000</span>{" "}over those 24 years — and closer to <span style={strong}>$244,000</span>{" "}
               if you kept investing it across the full 30. On paper that dwarfs the $34,000 in interest saved. You can see how
               the growth compounds with the{" "}
               <a href="/compound-interest" style={inlineLink}>compound interest calculator</a>.
@@ -178,21 +178,21 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Mistakes that make this an easy call — in the wrong direction</h2>
             <p style={p}>
-              <span style={strong}>Paying extra on the mortgage while carrying higher-rate debt.</span> A 22% credit card
+              <span style={strong}>Paying extra on the mortgage while carrying higher-rate debt.</span>{" "}A 22% credit card
               makes a 3% mortgage irrelevant — paying that card off is a guaranteed 22% return. Clear high-rate debt first,
               always, before a dollar of extra mortgage principal.
             </p>
             <p style={p}>
-              <span style={strong}>Prepaying with no emergency fund.</span> Money you send to your mortgage is locked in
+              <span style={strong}>Prepaying with no emergency fund.</span>{" "}Money you send to your mortgage is locked in
               your home — you can&apos;t easily get it back if you lose your job or face a big bill. Build three to six
               months of expenses in accessible savings before you tie money up in principal.
             </p>
             <p style={p}>
-              <span style={strong}>Skipping the 401(k) match to do it.</span> An employer match is an instant 50–100%
+              <span style={strong}>Skipping the 401(k) match to do it.</span>{" "}An employer match is an instant 50–100%
               return. Passing that up to earn a guaranteed 3% is a bad trade — capture the full match first.
             </p>
             <p style={p}>
-              <span style={strong}>Assuming you&apos;ll invest the difference when you&apos;d actually spend it.</span> The
+              <span style={strong}>Assuming you&apos;ll invest the difference when you&apos;d actually spend it.</span>{" "}The
               case for investing only holds if the money truly gets invested. If, honestly, that $200 would drift into
               everyday spending, then forced mortgage paydown may leave you better off than an investment plan you
               won&apos;t stick to. Know yourself.
@@ -210,16 +210,16 @@ export default function Article() {
             </p>
             <p style={p}>Lean toward paying it off early instead if any of these fits you:</p>
             <p style={p}>
-              <span style={strong}>1. The certainty is worth more to you than a probable extra return.</span> If being
+              <span style={strong}>1. The certainty is worth more to you than a probable extra return.</span>{" "}If being
               debt-free would genuinely improve your life and let you sleep, a guaranteed outcome has real value — take it.
             </p>
             <p style={p}>
-              <span style={strong}>2. You&apos;re near retirement or your income is unstable.</span> Reducing a big fixed
+              <span style={strong}>2. You&apos;re near retirement or your income is unstable.</span>{" "}Reducing a big fixed
               payment lowers your real risk when a market downturn or a job loss would hurt most. Certainty is worth more
               the less margin you have.
             </p>
             <p style={p}>
-              <span style={strong}>3. You know you wouldn&apos;t actually invest the difference.</span> If the honest
+              <span style={strong}>3. You know you wouldn&apos;t actually invest the difference.</span>{" "}If the honest
               alternative is spending it, the mortgage paydown is the better real-world result — a plan you&apos;ll follow
               beats a better one you won&apos;t.
             </p>

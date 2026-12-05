@@ -111,18 +111,18 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Where a 640 score actually sits</h2>
             <p style={p}>
-              640 is considered a <span style={strong}>&quot;fair&quot;</span> score, and it clears the bar for the major
-              loan programs. <span style={strong}>FHA</span> loans allow scores as low as 580 with 3.5% down — so at 640
-              you&apos;re comfortably above the floor. Most <span style={strong}>conventional</span> loans start around 620,
+              640 is considered a <span style={strong}>&quot;fair&quot;</span>{" "}score, and it clears the bar for the major
+              loan programs. <span style={strong}>FHA</span>{" "}loans allow scores as low as 580 with 3.5% down — so at 640
+              you&apos;re comfortably above the floor. Most <span style={strong}>conventional</span>{" "}loans start around 620,
               and VA and USDA lenders commonly work in this range too. You&apos;re eligible for several paths, not none.
             </p>
             <p style={p}>
               Here&apos;s the key thing most people get wrong: your score mostly sets your <span style={strong}>interest
-              rate</span>, not a hard yes-or-no. And it&apos;s only <span style={strong}>one of three levers</span> lenders
-              look at. The other two are your <span style={strong}>debt-to-income ratio</span> (how much of your income is
+              rate</span>, not a hard yes-or-no. And it&apos;s only <span style={strong}>one of three levers</span>{" "}lenders
+              look at. The other two are your <span style={strong}>debt-to-income ratio</span>{" "}(how much of your income is
               already spoken for) and your <span style={strong}>down payment</span>. A strong showing on those can offset a
               fair score — which is why checking{" "}
-              <a href="/qualify" style={inlineLink}>which loan programs you fit</a> matters more than fixating on the number
+              <a href="/qualify" style={inlineLink}>which loan programs you fit</a>{" "}matters more than fixating on the number
               alone.
             </p>
           </div>
@@ -136,11 +136,11 @@ export default function Article() {
               loan that gap is real money.
             </p>
             <p style={p}>
-              Take a <span style={strong}>$300,000 loan</span> as an illustration. Suppose a 640 score gets you around
-              <span style={strong}> 7.0%</span> while a 740 would get about <span style={strong}>6.25%</span> — a
+              Take a <span style={strong}>$300,000 loan</span>{" "}as an illustration. Suppose a 640 score gets you around
+              <span style={strong}> 7.0%</span>{" "}while a 740 would get about <span style={strong}>6.25%</span> — a
               three-quarter-point difference. That&apos;s roughly <span style={strong}>$1,996 a month versus $1,847</span> —
               about <span style={strong}>$150 more each month</span>, and close to <span style={strong}>$54,000 more in
-              total interest</span> over the full 30 years. (Rates move constantly, so treat the exact spread as
+              total interest</span>{" "}over the full 30 years. (Rates move constantly, so treat the exact spread as
               illustrative — but a higher score always points the same direction.)
             </p>
             <CalcCTA
@@ -150,7 +150,7 @@ export default function Article() {
               cta="Open the home affordability calculator"
             />
             <p style={p}>
-              Your <span style={strong}>down payment</span> is the other big lever you control right now. A larger one
+              Your <span style={strong}>down payment</span>{" "}is the other big lever you control right now. A larger one
               shrinks the loan, can remove or reduce mortgage insurance, and sometimes nudges your rate down — see how the
               targets work with the <a href="/down-payment" style={inlineLink}>down payment calculator</a>.
             </p>
@@ -160,17 +160,17 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Buy now, or wait to raise your score?</h2>
             <p style={p}>
-              This is the actual decision, and it&apos;s a genuine trade-off. <span style={strong}>Buy now</span> and
+              This is the actual decision, and it&apos;s a genuine trade-off. <span style={strong}>Buy now</span>{" "}and
               you&apos;re building equity instead of paying rent — but you&apos;re locking in a fair-credit rate and the
-              higher payment that comes with it. <span style={strong}>Wait six to twelve months</span> to move into a
+              higher payment that comes with it. <span style={strong}>Wait six to twelve months</span>{" "}to move into a
               higher score tier, and you could shave real money off that rate — but you&apos;re renting in the meantime, and
               home prices and base rates might rise or fall while you do.
             </p>
             <p style={p}>
-              Two honest points cut against over-thinking it. First, <span style={strong}>nobody can predict</span> where
+              Two honest points cut against over-thinking it. First, <span style={strong}>nobody can predict</span>{" "}where
               rates or prices go next — waiting for a better rate on your score can be undone by the whole market moving.
               Second, the rate you take today isn&apos;t necessarily forever: if your score climbs and rates fall, you can
-              <span style={strong}> refinance</span> later. That&apos;s not free and it&apos;s not guaranteed, but it means
+              <span style={strong}> refinance</span>{" "}later. That&apos;s not free and it&apos;s not guaranteed, but it means
               buying at 640 isn&apos;t a 30-year sentence at today&apos;s rate. The choice is real, but it isn&apos;t
               all-or-nothing.
             </p>
@@ -180,22 +180,22 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>Common mistakes at this score</h2>
             <p style={p}>
-              <span style={strong}>Assuming you&apos;re locked out and never checking.</span> Plenty of people at 640 talk
+              <span style={strong}>Assuming you&apos;re locked out and never checking.</span>{" "}Plenty of people at 640 talk
               themselves out of even getting pre-approved. Don&apos;t guess — a pre-approval costs little and tells you your
               real number and rate instead of a rumor.
             </p>
             <p style={p}>
-              <span style={strong}>Only talking to one lender.</span> Lenders weigh a 640 differently and price it
+              <span style={strong}>Only talking to one lender.</span>{" "}Lenders weigh a 640 differently and price it
               differently. Getting quotes from several within a short window (it counts as a single inquiry for scoring) can
               swing your rate more than a small score bump would.
             </p>
             <p style={p}>
-              <span style={strong}>Draining your savings for the down payment.</span> Emptying your accounts to put more
+              <span style={strong}>Draining your savings for the down payment.</span>{" "}Emptying your accounts to put more
               down — and leaving nothing for emergencies — trades one risk for a bigger one. A new home comes with surprise
               costs; keep a cushion so a broken furnace doesn&apos;t become a missed payment.
             </p>
             <p style={p}>
-              <span style={strong}>Opening new credit right before applying.</span> A new card or car loan in the months
+              <span style={strong}>Opening new credit right before applying.</span>{" "}A new card or car loan in the months
               before you apply can drop your score and inflate your debt-to-income ratio at the worst possible moment. Keep
               your credit stable from a few months out until you close.
             </p>
@@ -211,17 +211,17 @@ export default function Article() {
             </p>
             <p style={p}>But lean toward waiting and raising your score first if any of these fits you:</p>
             <p style={p}>
-              <span style={strong}>1. You&apos;re close to a threshold with simple fixes.</span> If paying down a couple of
+              <span style={strong}>1. You&apos;re close to a threshold with simple fixes.</span>{" "}If paying down a couple of
               card balances or correcting a credit-report error would lift you into a higher tier in a few months, the rate
               savings can be worth the short wait.
             </p>
             <p style={p}>
-              <span style={strong}>2. The higher-rate payment would strain your budget.</span> If the fair-credit payment
+              <span style={strong}>2. The higher-rate payment would strain your budget.</span>{" "}If the fair-credit payment
               is right at the edge of what you can handle, a lower rate isn&apos;t a luxury — it&apos;s the breathing room
               that keeps you out of trouble. Waiting to earn it is defensive, not greedy.
             </p>
             <p style={p}>
-              <span style={strong}>3. Buying now would wipe out your emergency fund.</span> If the only way to buy today is
+              <span style={strong}>3. Buying now would wipe out your emergency fund.</span>{" "}If the only way to buy today is
               to leave yourself with no cushion, wait and build one first. Homeownership without a safety net is fragile.
             </p>
             <p style={p}>

@@ -136,7 +136,7 @@ export default function Article() {
             prefers your housing payment to stay around 29% of gross monthly income and your total debts around 41%,
             though those ceilings can be exceeded with strong credit and reserves. If you want to see roughly where
             you&apos;d land on the payment side, run the numbers through our{' '}
-            <a href="/mortgage" style={linkStyle}>mortgage calculator</a> before you talk to a lender.
+            <a href="/mortgage" style={linkStyle}>mortgage calculator</a>{" "}before you talk to a lender.
           </p>
         </section>
 
