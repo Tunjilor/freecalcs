@@ -216,10 +216,10 @@ const POSTS = [
   {
     slug:'28-36-rule-mortgage',
     title:'The 28/36 Rule: How Much House Can You Actually Afford?',
-    excerpt:'Banks use the 28/36 rule to decide how much mortgage you qualify for. Here is how to apply it to your income and debt - and when to ignore it.',
+    excerpt:'Turn your salary and debts into a real home price with the 28/36 rule, see the DTI limits Fannie Mae, FHA and VA actually allow in 2026, and why approved is not the same as affordable.',
     category:'Mortgage',
     categoryColor:'#2563eb',
-    readTime:'5 min',
+    readTime:'10 min',
     date:'Apr 18, 2026',
     related:'/qualify',
     relatedLabel:'Mortgage Qualifier',
