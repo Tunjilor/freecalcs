@@ -298,6 +298,14 @@ export default function Article() {
             { href: "/home-affordability", label: "Home Affordability Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/mortgage-refinance-requirements", label: "Mortgage refinance requirements 2026" },
+            { href: "/blog/pay-off-low-rate-mortgage-early", label: "Should you pay off a 3% mortgage early?" },
+            { href: "/blog/pay-off-mortgage-early", label: "How to pay off your mortgage early" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

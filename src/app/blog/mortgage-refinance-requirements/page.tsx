@@ -197,6 +197,13 @@ export default function Article() {
         </p>
 
         <RelatedTools tools={[{href:'/refinance',label:'Refinance Calculator'},{href:'/heloc',label:'HELOC Calculator'},{href:'/mortgage',label:'Mortgage Calculator'}]} />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/should-i-refinance-to-save-200-a-month", label: "Should you refinance to save $200 a month?" },
+            { href: "/blog/pay-off-low-rate-mortgage-early", label: "Should you pay off a 3% mortgage early?" },
+          ]}
+        />
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 20 }}>
           <a href="/blog" style={{ background: '#fff', color: '#2563eb', fontSize: 13, fontWeight: 600, padding: '10px 20px', borderRadius: 10, border: '1px solid #bfdbfe', textDecoration: 'none' }}>← All Articles</a>
           <a href="/qualify" style={{ background: '#2563eb', color: '#fff', fontSize: 13, fontWeight: 600, padding: '10px 20px', borderRadius: 10, textDecoration: 'none' }}>Mortgage Qualifier</a>

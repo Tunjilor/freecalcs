@@ -126,6 +126,7 @@ export const downPaymentDef: CalculatorDefinition<DownPaymentInputs, DownPayment
   relatedArticles: [
     { slug: "blog/fha-loan-requirements", label: "FHA loan requirements 2026" },
     { slug: "blog/fha-vs-conventional-which-is-cheaper", label: "FHA vs conventional: which is cheaper?" },
+    { slug: "blog/can-i-buy-a-house-with-640-credit-score", label: "Can you buy a house with a 640 credit score?" },
   ],
 
   faqs: [

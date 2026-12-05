@@ -80,7 +80,10 @@ export const mortgageRecastDef: CalculatorDefinition<MortgageRecastInputs, Mortg
   ],
 
   related: [relatedLink("mortgage-payoff"), relatedLink("refinance"), relatedLink("amortization"), relatedLink("mortgage"), relatedLink("heloc")],
-  relatedArticles: [{ slug: "blog/pay-off-mortgage-early", label: "Should you pay off your mortgage early?" }],
+  relatedArticles: [
+    { slug: "blog/pay-off-mortgage-early", label: "How to pay off your mortgage early" },
+    { slug: "blog/pay-off-low-rate-mortgage-early", label: "Should you pay off a 3% mortgage early?" },
+  ],
 
   faqs: [
     { q: "What is a mortgage recast?", a: "Your lender re-amortizes the remaining balance after you make a large principal payment. The rate and remaining term stay the same, so the monthly payment drops." },

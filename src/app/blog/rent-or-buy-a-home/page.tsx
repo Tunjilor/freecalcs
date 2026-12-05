@@ -279,6 +279,14 @@ export default function Article() {
             { href: "/down-payment", label: "Down Payment Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/28-36-rule-mortgage", label: "The 28/36 rule: how much house can you afford?" },
+            { href: "/blog/can-i-buy-a-house-with-640-credit-score", label: "Can you buy a house with a 640 credit score?" },
+            { href: "/blog/how-big-should-emergency-fund-be", label: "How big should your emergency fund be?" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

@@ -143,6 +143,10 @@ export const capitalGainsDef: CalculatorDefinition<CapitalGainsInputs, CapitalGa
     relatedLink("investment-return"),
   ],
 
+  relatedArticles: [
+    { slug: "blog/2026-tax-brackets-guide", label: "2026 federal tax brackets guide" },
+  ],
+
   faqs: [
     { q: "What's the difference between short-term and long-term capital gains?", a: "It's the holding period. If you held the asset one year or less, the gain is short-term and taxed at your ordinary income tax rates (10–37%). Held more than a year, it's long-term and taxed at the preferential 0%, 15%, or 20% rates. The one-year line is the single biggest lever on your capital-gains bill." },
     { q: "What are the long-term capital gains rates for 2026?", a: "Long-term gains are taxed at 0%, 15%, or 20% depending on your taxable income. For 2026 (single), the 0% rate applies up to $49,450 of income, 15% up to $545,500, and 20% above that; married-filing-jointly thresholds are roughly double. The gain stacks on top of your ordinary income to determine which rate(s) apply." },

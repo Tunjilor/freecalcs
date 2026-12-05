@@ -142,6 +142,10 @@ export const personalLoanDef: CalculatorDefinition<PersonalLoanInputs, PersonalL
     relatedLink("amortization"),
     relatedLink("student-loan"),],
 
+  relatedArticles: [
+    { slug: "blog/heloc-to-pay-off-credit-card-debt", label: "Should you use a HELOC to pay off credit card debt?" },
+  ],
+
   faqs: [
     { q: "What is an origination fee and how does it work?", a: "An origination fee is a one-time charge (commonly 1–8% of the loan) that most personal-loan lenders deduct from the money you receive. If you borrow $20,000 with a 5% fee, $1,000 is taken off the top — you get $19,000 but still repay $20,000 plus interest. That's why it raises your true APR." },
     { q: "What's the difference between APR and interest rate?", a: "The interest rate is the cost of borrowing the principal. The APR is meant to include fees like origination, so it reflects the true annual cost. When a loan has an origination fee, its real APR is higher than the quoted rate — this calculator computes that true APR for you." },

@@ -153,6 +153,7 @@ export const mortgagePointsDef: CalculatorDefinition<MortgagePointsInputs, Mortg
   ],
   relatedArticles: [
     { slug: "blog/mortgage-refinance-requirements", label: "Refinance requirements in 2026" },
+    { slug: "blog/should-i-refinance-to-save-200-a-month", label: "Should you refinance to save $200 a month?" },
   ],
 
   faqs: [

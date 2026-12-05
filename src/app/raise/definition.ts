@@ -89,7 +89,9 @@ export const raiseDef: CalculatorDefinition<RaiseInputs, RaiseResults> = {
   ],
 
   related: [relatedLink("salary"), relatedLink("paycheck"), relatedLink("hourly-to-salary"), relatedLink("inflation"), relatedLink("budget")],
-  relatedArticles: [],
+  relatedArticles: [
+    { slug: "blog/2026-tax-brackets-guide", label: "2026 federal tax brackets guide" },
+  ],
 
   faqs: [
     { q: "How do I calculate a raise?", a: "Multiply your current salary by the raise percentage and add it on. A 4% raise on $60,000 is $2,400, making your new salary $62,400." },

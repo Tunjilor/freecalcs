@@ -89,6 +89,13 @@ export default function Article() {
           </div>
         </div>
         <RelatedTools tools={[{href:'/tax',label:'Income Tax Calculator'},{href:'/tax-refund',label:'Tax Refund Estimator'},{href:'/paycheck',label:'Paycheck Calculator'}]} />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/roth-vs-traditional-95k-income", label: "Roth or traditional at $95,000 a year?" },
+            { href: "/blog/starting-retirement-savings-at-42", label: "Starting retirement savings at 42 — is it too late?" },
+          ]}
+        />
         <div style={{display:'flex',gap:12,flexWrap:'wrap',marginTop:20}}>
           <a href="/blog" style={{background:'#fff',color:'#2563eb',fontSize:13,fontWeight:600,padding:'10px 20px',borderRadius:10,border:'1px solid #bfdbfe',textDecoration:'none'}}>← All Articles</a>
           <a href="/tax" style={{background:'#2563eb',color:'#fff',fontSize:13,fontWeight:600,padding:'10px 20px',borderRadius:10,textDecoration:'none'}}>Income Tax Calculator</a>

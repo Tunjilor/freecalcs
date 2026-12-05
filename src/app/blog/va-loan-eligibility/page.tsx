@@ -205,6 +205,13 @@ export default function Article() {
         </p>
 
         <RelatedTools tools={[{href:'/va-loan',label:'VA Loan Calculator'},{href:'/home-affordability',label:'Home Affordability Calculator'},{href:'/qualify',label:'Mortgage Qualifier'}]} />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/using-your-va-loan-twice", label: "Using your VA loan twice" },
+            { href: "/blog/fha-vs-conventional-vs-va-vs-usda", label: "FHA vs conventional vs VA vs USDA: all four compared" },
+          ]}
+        />
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 20 }}>
           <a href="/blog" style={{ background: '#fff', color: '#2563eb', fontSize: 13, fontWeight: 600, padding: '10px 20px', borderRadius: 10, border: '1px solid #bfdbfe', textDecoration: 'none' }}>← All Articles</a>
           <a href="/qualify" style={{ background: '#2563eb', color: '#fff', fontSize: 13, fontWeight: 600, padding: '10px 20px', borderRadius: 10, textDecoration: 'none' }}>Mortgage Qualifier</a>

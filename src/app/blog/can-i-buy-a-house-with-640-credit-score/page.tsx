@@ -270,6 +270,14 @@ export default function Article() {
             { href: "/mortgage", label: "Mortgage Calculator" },
           ]}
         />
+        <RelatedTools
+          heading="Keep reading"
+          tools={[
+            { href: "/blog/fha-loan-requirements", label: "FHA loan requirements 2026" },
+            { href: "/blog/fha-vs-conventional-which-is-cheaper", label: "FHA vs conventional: which is cheaper?" },
+            { href: "/blog/28-36-rule-mortgage", label: "The 28/36 rule: how much house can you afford?" },
+          ]}
+        />
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
           <a

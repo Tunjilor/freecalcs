@@ -129,7 +129,9 @@ export const hourlyToSalaryDef: CalculatorDefinition<HourlyInputs, HourlyResults
   ],
 
   related: [relatedLink("time-card-calculator"), relatedLink("salary"), relatedLink("paycheck"), relatedLink("tax"), relatedLink("self-employment-tax"), relatedLink("raise")],
-  relatedArticles: [],
+  relatedArticles: [
+    { slug: "blog/2026-tax-brackets-guide", label: "2026 federal tax brackets guide" },
+  ],
 
   faqs: [
     { q: "How do I convert hourly pay to salary?", a: "Multiply your hourly rate by the hours you work each week, then by the number of paid weeks in a year. At 40 hours and 52 weeks, that's your hourly rate × 2,080." },
