@@ -4,7 +4,7 @@ import RelatedTools from "@/components/blog/RelatedTools";
 import { tokens as t } from "@/lib/calculator/tokens";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
-import { ORGANIZATION } from "@/components/SiteJsonLd";
+import Author, { AUTHORS } from "@/components/Author";
 
 const URL = "https://www.freecalcs.io/blog/what-fed-rate-hike-means-for-your-loans";
 const TITLE = "Fed Rate Hike: What It Means for Your Loans";
@@ -14,12 +14,17 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: `${TITLE} | freecalcs.io`,
   description: DESCRIPTION,
+  authors: [{ name: "Glen Turner" }],
   alternates: { canonical: URL },
   openGraph: { title: TITLE, description: DESCRIPTION, url: URL, siteName: "FreeCalcs", type: "article" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
 const faqs = [
+  {
+    q: "What is the federal funds rate?",
+    a: "The federal funds rate is the rate banks charge each other for overnight loans. The Federal Reserve sets a target range for it and uses open-market operations to keep the actual rate inside that range. You don't borrow at it directly — but it influences the prime rate, Treasury yields, and ultimately the rates you do pay on cards, HELOCs, auto loans, and mortgages.",
+  },
   {
     q: "Did the Federal Reserve raise interest rates in December 2026?",
     a: "Yes. On December 9, 2026 the Federal Open Market Committee raised its target range for the federal funds rate by 0.25 percentage points, from 3.75%–4.00% to 4.00%–4.25%. The vote was 12–0. It's the second increase of 2026, following a quarter-point hike in September.",
@@ -31,6 +36,10 @@ const faqs = [
   {
     q: "Will my credit card interest rate go up?",
     a: "Most credit cards have a variable APR tied to the prime rate, so yes — your rate will probably rise by about the same 0.25 points, typically within a billing cycle or two. Your cardholder agreement spells out the formula (usually prime plus a margin) and when the change takes effect for your account.",
+  },
+  {
+    q: "How does a Fed rate increase affect personal loans?",
+    a: "Fixed-rate personal loans don't change once you sign — your rate and payment are locked for the life of the loan. Variable-rate personal loans can move with the prime rate, so your payment may rise at the next adjustment. For new loans, offers may come in slightly higher after a Fed increase, though the exact rate still depends on the lender and your credit.",
   },
   {
     q: "Will auto loan rates rise?",
@@ -90,7 +99,7 @@ export default function Article() {
         headline="What the Fed's December 2026 Rate Hike Means for Your Loans"
         description={DESCRIPTION}
         url={URL}
-        author={ORGANIZATION}
+        author={AUTHORS.glen}
         datePublished="2026-12-12"
         section="Loans & Debt"
       />
@@ -120,6 +129,9 @@ export default function Article() {
       </div>
 
       <div style={{ maxWidth: read, margin: "0 auto", padding: "40px 16px" }}>
+        {/* Author byline + bio */}
+        <Author author={AUTHORS.glen} />
+
         <div style={card}>
 
           {/* The facts */}
@@ -230,9 +242,19 @@ export default function Article() {
               see the monthly effect.
             </p>
             <p style={p}>
-              And on auto loans: the one you already have doesn&apos;t change. For a new car, run quotes through the
-              {" "}<a href="/auto-loan" style={inlineLink}>auto loan calculator</a> with the actual rate the dealer or
-              lender offers you — not a Fed-rate rule of thumb.
+              <span style={strong}>A new $35,000 auto loan over 60 months.</span> Hypothetically, a rate of
+              <span style={strong}> 7.25%</span> instead of <span style={strong}>7.00%</span> raises the monthly payment
+              from <span style={strong}>$693.04</span> to <span style={strong}>$697.18</span> — a difference of
+              <span style={strong}> $4.14</span> a month, or about <span style={strong}>$248</span> over the life of the
+              loan. The existing fixed-rate loan you already have doesn&apos;t change. For a new car, run the dealer or
+              lender&apos;s actual quote through the <a href="/auto-loan" style={inlineLink}>auto loan calculator</a> —
+              not a Fed-rate rule of thumb.
+            </p>
+            <p style={p}>
+              <span style={strong}>Personal loans.</span> Fixed-rate personal loans don&apos;t change after you sign —
+              your payment is locked. Variable-rate personal loans can move with the prime rate, and new offers may come
+              in slightly higher after a Fed increase. The <a href="/personal-loan" style={inlineLink}>personal loan
+              calculator</a> turns a quoted rate and term into the real monthly payment and total interest.
             </p>
           </div>
 
@@ -298,16 +320,21 @@ export default function Article() {
           <div style={{ marginBottom: 32 }}>
             <h2 style={h2}>The outlook</h2>
             <p style={p}>
-              The committee released updated economic projections alongside the December decision. Those are
-              <span style={strong}> individual officials&apos; estimates</span>, not a committee promise — they&apos;re a
-              snapshot of what each person on the FOMC thinks is likely if inflation and the jobs market evolve a certain
-              way. They aren&apos;t a path the Fed has committed to.
+              Alongside the December decision, the Fed published its Summary of Economic Projections. The median
+              projection puts the federal funds rate at <span style={strong}>4.6%</span> at the end of 2027 and PCE
+              inflation at <span style={strong}>2.4%</span> for 2027 (<a
+                href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+                style={inlineLink}
+                rel="noopener"
+                target="_blank"
+              >Federal Reserve, Summary of Economic Projections, Dec 9, 2026</a>). Each of those numbers is the middle of
+              a range of <span style={strong}>individual officials&apos; estimates</span>, not a committee promise.
             </p>
             <p style={p}>
               If inflation cools faster than expected, the Fed can hold rates or cut. If it stays sticky, the committee
               can raise again. The next scheduled decision is on <span style={strong}>January 27, 2027</span>, and the
-              specific reasoning in that statement will matter more for the path from here than any projection published
-              today. Any plan you make now should still work if the Fed holds, raises, or cuts in January.
+              reasoning in that statement will matter more for the path from here than any projection published today.
+              Any plan you make now should still work if the Fed holds, raises, or cuts in January.
             </p>
           </div>
 
@@ -349,6 +376,7 @@ export default function Article() {
             { href: "/debt-payoff", label: "Debt Payoff Calculator" },
             { href: "/heloc", label: "HELOC Calculator" },
             { href: "/auto-loan", label: "Auto Loan Calculator" },
+            { href: "/personal-loan", label: "Personal Loan Calculator" },
             { href: "/compound-interest", label: "Compound Interest Calculator" },
             { href: "/savings-goal", label: "Savings Goal Calculator" },
           ]}
