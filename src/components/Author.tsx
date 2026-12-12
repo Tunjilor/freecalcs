@@ -16,6 +16,11 @@ export const AUTHORS: Record<string, AuthorInfo> = {
     title: 'U.S. Army veteran',
     bio: "4½ years of service including two tours in Iraq and one in Afghanistan, and a service-connected disabled vet. I've bought two homes with the VA loan: my first in Tampa Bay, Florida, and the one I live in now near Atlanta, Georgia.",
   },
+  glen: {
+    name: 'Glen Turner',
+    title: 'founder of FreeCalcs',
+    bio: 'I built freecalcs.io and write the blog posts that go alongside the calculators — the goal is plain numbers you can check, not hand-waving.',
+  },
 };
 
 const wrap: CSSProperties = { display: 'flex', gap: 14, alignItems: 'flex-start', background: '#fff', border: '1px solid #e2e8f0', borderRadius: 12, padding: '16px 18px', margin: '0 0 32px' };
