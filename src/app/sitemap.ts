@@ -107,6 +107,7 @@ const pages: { path: string; src: string; priority: number; changeFreq: ChangeFr
   { path: '/tip', src: 'src/app/tip', priority: 0.7, changeFreq: 'monthly' },
   { path: '/blog', src: 'src/app/blog/page.tsx', priority: 0.8, changeFreq: 'weekly' },
   ...[
+    'what-fed-rate-hike-means-for-your-loans',
     'using-your-va-loan-twice',
     'heloc-to-pay-off-credit-card-debt',
     'roth-vs-traditional-95k-income',

@@ -13,6 +13,17 @@ const card: React.CSSProperties = { background:C.white, borderRadius:16, boxShad
 
 const POSTS = [
   {
+    slug:'what-fed-rate-hike-means-for-your-loans',
+    title:'What the Fed’s December 2026 Rate Hike Means for Your Loans',
+    excerpt:'The Fed raised rates 0.25 points on Dec 9, 2026 — the second hike of the year. What actually changes for your mortgage, cards, HELOC, and savings, with the dollar impact on each.',
+    category:'Loans & Debt',
+    categoryColor:'#dc2626',
+    readTime:'8 min',
+    date:'Dec 12, 2026',
+    related:'/mortgage',
+    relatedLabel:'Mortgage Calculator',
+  },
+  {
     slug:'15-year-vs-30-year-mortgage',
     title:'15-Year vs 30-Year Mortgage: Which Should You Actually Choose?',
     excerpt:'The 15-year has a lower rate and far less interest — but its higher payment is both its strength and its risk. And a 30-year paid like a 15 captures most of the savings while keeping your flexibility.',
