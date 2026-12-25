@@ -2,12 +2,15 @@ import type { Metadata } from 'next';
 import TipCalculator from './calculator';
 import JsonLd from '@/components/calculator/JsonLd';
 
+const TITLE = 'Tip Calculator: Tip, Total & Split the Bill | freecalcs.io';
+const DESCRIPTION = 'Enter your bill to see the tip, the total and what each person owes. Pick a tip %, round up, or tip on the pre-tax amount. Free, instant, no sign-up.';
+
 export const metadata: Metadata = {
-  title: 'Tip Calculator | Bill Splitter & Service Presets',
-  description: 'Calculate tips and split bills. Custom tip percentage, service presets for restaurants, bars, salons, and rideshare. Free, instant, no sign-up.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.freecalcs.io/tip' },
-  openGraph: { title: 'Tip Calculator | freecalcs.io', description: 'Calculate tips and split bills with service presets for restaurants, bars, salons, and rideshare.', url: 'https://www.freecalcs.io/tip', siteName: 'FreeCalcs', type: 'website' },
-  twitter: { card: 'summary_large_image', title: 'Tip Calculator | freecalcs.io', description: 'Calculate tips and split bills. Service presets for restaurants, bars, and salons.' },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: 'https://www.freecalcs.io/tip', siteName: 'FreeCalcs', type: 'website' },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
 const faqs = [
@@ -17,7 +20,7 @@ const faqs = [
   { q: 'What is the appropriate tip for different services?', a: 'US guidelines: Restaurant servers: 18–22%; Bartenders: $1–2/drink or 15–20%; Hair stylists/barbers: 15–25%; Food delivery: 15–20% (min $3–5); Taxi/rideshare: 15–20%; Hotel housekeeping: $2–5/night; Valet: $2–5.' },
   { q: 'How do you calculate a 20% tip quickly in your head?', a: "Move the decimal one place left for 10%, then double for 20%. For a $67.50 bill: 10% = $6.75, doubled = $13.50. For 15%: find 10% ($6.75) and add half ($3.38) to get $10.13." },
   { q: 'How much should I tip for food delivery and takeout in 2026?', a: "For delivery: 15–20% is standard, with a minimum of $4–5 regardless of bill size (delivery workers often cover their own gas and vehicle costs). For bad weather, remote addresses, or large orders, tip on the higher end. For takeout/counter service: 10–15% is now considered polite for complex orders; $0–10% is acceptable for simple counter pickup. These norms have shifted significantly since 2020." },
-  { q: 'Is 20% now the standard tip, or is 15% still acceptable?', a: "Tipping norms have shifted. In 2026, 20% of the pre-tax bill is widely considered the new baseline for good sit-down restaurant service — not exceptional, just satisfactory. 15% now signals below-average service. 25%+ is appropriate for excellent service or when servers go significantly above expectations. This shift reflects rising costs and stagnant tipped-minimum wages in many states." },
+  { q: 'Is 20% now the standard tip, or is 15% still acceptable?', a: "Both are common. Full-service restaurants on Toast's payment system averaged a 19.3% tip in early 2026, while 57% of US adults told Pew Research Center in 2023 that they would tip 15% or less for an average sit-down meal. For good table service, 18–20% is a safe choice, with more for excellent service." },
 ];
 
 // The serializable slice <JsonLd> needs. Declared after `faqs` because it
@@ -26,7 +29,7 @@ const faqs = [
 const def = {
   slug: 'tip',
   h1: 'Tip Calculator',
-  metaDescription: 'Calculate tips and split bills with custom percentages and service presets for restaurants, bars, salons, and rideshare.',
+  metaDescription: DESCRIPTION,
   faqs,
   hub: 'everyday',
 } as const;
@@ -50,7 +53,7 @@ export default function Page() {
         <div style={{ maxWidth: 720, margin: '0 auto', padding: '48px 20px 80px' }}>
           <h2 style={{ fontSize: 22, fontWeight: 800, color: '#111', marginBottom: 16 }}>US Tipping Guide: How Much to Tip in Every Situation</h2>
           <p style={{ fontSize: 15, color: '#374151', lineHeight: 1.8, marginBottom: 16 }}>Tipping in the United States is not optional for most service workers — it is the primary source of their income. Many servers earn a federal tipped minimum wage of $2.13/hour (with states required to make up the difference if tips don't reach regular minimum wage, though enforcement varies widely). In practice, US servers rely on tips for 60–70% of their total income. This is why tipping norms exist and why they carry real financial consequences.</p>
-          <p style={{ fontSize: 15, color: '#374151', lineHeight: 1.8, marginBottom: 16 }}>Norms have shifted in recent years. A 2026 survey found that 20% is now considered the standard baseline for good restaurant service, up from 15% a decade ago. Rising food costs and stagnant wage floors have driven this shift. Many diners now tip 22–25% for excellent service and reserve 15% for below-average experiences.</p>
+          <p style={{ fontSize: 15, color: '#374151', lineHeight: 1.8, marginBottom: 16 }}>So what do people actually leave? Full-service restaurants using Toast&apos;s payment system averaged a 19.3% tip in the first quarter of 2026 (<a href="https://pos.toasttab.com/blog/on-the-line/what-is-the-average-tip-percentage" style={{ color: '#2563eb' }}>Toast</a>). People report lower figures when asked: in a 2023 survey of 11,945 US adults, 57% said they would tip 15% or less for an average sit-down meal, and a quarter said 20% or more (<a href="https://www.pewresearch.org/2023/11/09/services-americans-do-and-dont-tip-for-and-how-much/" style={{ color: '#2563eb' }}>Pew Research Center</a>). For good table service, 18–20% is a safe choice.</p>
 
           <h2 style={{ fontSize: 20, fontWeight: 800, color: '#111', marginBottom: 12, marginTop: 32 }}>Complete 2026 Tipping Reference</h2>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 24px', marginBottom: 24 }}>

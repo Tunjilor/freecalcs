@@ -19,11 +19,11 @@ export const autoLoanDef: CalculatorDefinition<AutoLoanInputs, AutoLoanResults> 
   hub: "loans",
   h1: "Auto Loan Calculator",
   valueProp: "Estimate your car payment with trade-in, sales tax, fees, and extra payments.",
-  title: "Auto Loan Calculator | freecalcs.io",
+  title: "Auto Loan Calculator: New & Used Car Payment | freecalcs.io",
   metaDescription:
-    "Free auto loan calculator: your monthly car payment with down payment, trade-in, sales tax and fees, plus total interest, total cost and extra payments.",
+    "Financing a new or used car? See your monthly payment with down payment, trade-in, sales tax and fees, plus total interest and early payoff savings.",
   primaryKeyword: "Auto Loan Calculator",
-  secondaryKeywords: ["car payment calculator", "auto loan interest", "car loan APR", "vehicle finance calculator"],
+  secondaryKeywords: ["car payment calculator", "financing a new car calculator", "auto loan interest", "car loan APR", "vehicle finance calculator"],
   intro:
     "Buying a car is really two decisions — the price and the financing — and the second one quietly costs thousands. This auto loan calculator turns your vehicle price, down payment, trade-in, sales tax, and APR into a real monthly payment, then shows the total interest and the true out-the-door cost so you can negotiate the loan, not just the sticker.",
   commercialIntent: 5,
@@ -133,6 +133,7 @@ export const autoLoanDef: CalculatorDefinition<AutoLoanInputs, AutoLoanResults> 
     relatedLink("car-affordability"),],
 
   faqs: [
+    { q: "How much does it cost to finance a new car?", a: "It depends on the amount financed, the APR, and the term. For example, a $35,000 new car with $3,000 down, 7% sales tax, and $500 in fees means financing $34,950. At 6.5% APR over 60 months, that is about $684 a month and $6,080 in total interest. Over 84 months the payment drops to about $519, but interest rises to about $8,645." },
     { q: "How is a car loan payment calculated?", a: "Your payment uses the standard amortization formula on the amount financed (vehicle price + sales tax + fees − down payment − trade-in): P × [r(1+r)^n] / [(1+r)^n − 1], where r is the monthly APR and n is the number of months. Early payments are mostly interest; later ones are mostly principal." },
     { q: "Does a trade-in reduce my sales tax?", a: "In most U.S. states, yes — sales tax is charged on the price minus your trade-in value, so a trade-in lowers both the amount financed and the tax. A handful of states tax the full price; this calculator uses the common trade-in-credit rule." },
     { q: "Is a longer loan term a good idea?", a: "A longer term (72–84 months) lowers the monthly payment but increases total interest and keeps you 'underwater' — owing more than the car is worth — for longer, because cars depreciate quickly. If you can afford the payment on a 48–60 month term, it usually costs far less overall." },
@@ -146,7 +147,7 @@ export const autoLoanDef: CalculatorDefinition<AutoLoanInputs, AutoLoanResults> 
     whatIsIt:
       "An auto loan is a secured, amortizing loan: the car is the collateral, and you repay a fixed amount each month that covers interest plus a shrinking slice of the principal. The amount you actually finance isn't just the sticker price — it's the price plus sales tax and dealer fees, minus your down payment and trade-in.\n\nThat 'amount financed' is what interest is charged on, which is why rolling taxes and fees into the loan quietly raises your total cost: you pay interest on them for the life of the loan.",
     whyItMatters:
-      "Dealers negotiate in monthly payments because a lower payment can hide a longer term and thousands more in interest. A $35,000 car at 6.5% costs about $4,600 in interest over 60 months — but stretch it to 84 months for a smaller payment and the interest climbs sharply while the car keeps depreciating.\n\nSeeing the total interest and out-the-door cost — not just the payment — is what lets you compare offers honestly. Two loans with the same monthly payment can differ by thousands once you account for term length and fees.",
+      "Dealers negotiate in monthly payments because a lower payment can hide a longer term and thousands more in interest. Financing $35,000 at 6.5% costs about $6,100 in interest over 60 months — but stretch it to 84 months for a smaller payment and the interest climbs to about $8,700 while the car keeps depreciating.\n\nSeeing the total interest and out-the-door cost — not just the payment — is what lets you compare offers honestly. Two loans with the same monthly payment can differ by thousands once you account for term length and fees.",
     whatToDoNext:
       "Get pre-approved by your own bank or credit union before you shop, so you walk in with a rate to beat and can treat dealer financing as just another quote. Negotiate the car's price and the financing separately — never let them be blended into 'what payment are you looking for?'\n\nThen use the scenarios above to test a shorter term, a bigger down payment, or an extra monthly payment. Even a modest extra amount each month can shave months off the loan and keep you from being underwater.",
   },

@@ -22,7 +22,7 @@ const SERVICE_PRESETS = [
   { label:'Food Delivery', tip:15 },
   { label:'Hair / Salon', tip:20 },
   { label:'Taxi / Rideshare', tip:15 },
-  { label:'Hotel Housekeeping', tip:5 },
+  { label:'Nail Salon', tip:18 },
   { label:'Spa / Massage', tip:20 },
   { label:'Pizza Delivery', tip:15 },
 ];
@@ -55,7 +55,6 @@ export default function TipCalculator(){
   };
 
   const billAmt    = parseFloat(bill.replace(/[^0-9.]/g,''))||0;
-  const taxAmt     = billAmt * (parseFloat(taxRate)||0) / 100;
   const preTaxAmt  = taxRate && parseFloat(taxRate)>0 ? billAmt / (1 + (parseFloat(taxRate)||0)/100) : billAmt;
   const tipBase    = tipOnPreTax ? preTaxAmt : billAmt;
   const activeTip = customTip ? parseFloat(customTip)||0 : tipPct;
@@ -223,7 +222,7 @@ export default function TipCalculator(){
                   <span style={{fontSize:13,fontWeight:700,color}}>{range}</span>
                 </div>
               ))}
-              {parseFloat(taxRate)>0&&tipOnPreTax&&(<p style={{fontSize:12,color:'#2563eb',background:'#eff6ff',borderRadius:8,padding:'8px 10px',margin:'0 0 10px'}}>Tipping on pre-tax amount: {fmt2(billAmt-taxAmt)} instead of full {fmt2(billAmt)} bill</p>)}
+              {parseFloat(taxRate)>0&&tipOnPreTax&&(<p style={{fontSize:12,color:'#2563eb',background:'#eff6ff',borderRadius:8,padding:'8px 10px',margin:'0 0 10px'}}>Tipping on pre-tax amount: ${fmt2(preTaxAmt)} instead of the full ${fmt2(billAmt)} bill</p>)}
               <p style={{fontSize:11,color:'#9ca3af',margin:'10px 0 0',lineHeight:1.5}}>Tip culture varies by country. In the US, 18-20% is standard for sit-down restaurants. Tipping is discretionary in all cases.</p>
             </div>
           </div>
