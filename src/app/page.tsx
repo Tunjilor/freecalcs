@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import HomeSearch from "@/components/home/HomeSearch";
 import QuickCalculators from "@/components/home/QuickCalculators";
+import CategoryToggle from "@/components/home/CategoryToggle";
 import SiteJsonLd from "@/components/SiteJsonLd";
 import ItemListJsonLd from "@/components/ItemListJsonLd";
 
@@ -116,14 +117,21 @@ export const metadata: Metadata = {
 };
 
 const categories = [
-  { label: "🏠 Real estate & mortgage", start: 0, end: 19 },
-  { label: "🏦 Loans & debt", start: 19, end: 29 },
-  { label: "🧾 Taxes", start: 29, end: 35 },
-  { label: "💰 Income & finance", start: 35, end: 47 },
-  { label: "📈 Investing & retirement", start: 47, end: 60 },
-  { label: "🛡️ Insurance", start: 60, end: 63 },
-  { label: "❤️ Health & everyday", start: 63, end: 91 },
+  { id: "mortgage", label: "Real estate & mortgage", icon: "🏠", start: 0, end: 19 },
+  { id: "loans", label: "Loans & debt", icon: "🏦", start: 19, end: 29 },
+  { id: "taxes", label: "Taxes", icon: "🧾", start: 29, end: 35 },
+  { id: "income", label: "Income & finance", icon: "💰", start: 35, end: 47 },
+  { id: "investing", label: "Investing & retirement", icon: "📈", start: 47, end: 60 },
+  { id: "insurance", label: "Insurance", icon: "🛡️", start: 60, end: 63 },
+  { id: "health", label: "Health & fitness", icon: "❤️", start: 63, end: 75 },
+  { id: "everyday", label: "Everyday & school", icon: "🧮", start: 75, end: 91 },
 ];
+
+// Long categories show this many cards until "View all" is pressed. Every card
+// is still in the static HTML; the extras are hidden with CSS only. Categories
+// that would hide fewer than MIN_HIDDEN cards just show everything.
+const VISIBLE = 8;
+const MIN_HIDDEN = 4;
 
 const blogPosts = [
   { slug: "compound-interest-explained", title: "Compound Interest Explained: How Your Money Snowballs", category: "Investing", color: "#7c3aed" },
@@ -131,6 +139,10 @@ const blogPosts = [
   { slug: "how-to-calculate-mortgage-payment", title: "How to Calculate Your Mortgage Payment", category: "Mortgage", color: "#2563eb" },
   { slug: "what-is-tdee", title: "What is TDEE and How Many Calories Should You Eat?", category: "Health", color: "#10b981" },
 ];
+
+function collapses(cat: { start: number; end: number }) {
+  return cat.end - cat.start - VISIBLE >= MIN_HIDDEN;
+}
 
 export default function Home() {
   return (
@@ -154,10 +166,9 @@ export default function Home() {
           margin-bottom: 0;
         }
         .calc-card {
-          background: rgba(255,255,255,0.9);
-          backdrop-filter: blur(12px);
-          -webkit-backdrop-filter: blur(12px);
-          border: 1px solid rgba(226,232,240,0.8);
+          background: #fff;
+          border: 1px solid #dbe3ee;
+          box-shadow: 0 1px 3px rgba(15,23,42,0.06);
           border-radius: 18px;
           padding: 22px 18px;
           text-decoration: none;
@@ -173,14 +184,24 @@ export default function Home() {
           transform: translateY(-3px);
         }
         .calc-icon { font-size: 28px; line-height: 1; margin-bottom: 6px; }
+        .calc-card:focus-visible, .cat-toggle:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+        .calc-grid:not([data-expanded]) .calc-extra { display: none; }
+        [data-calc-section][data-searching] .calc-extra { display: flex; }
+        [data-calc-section][data-searching] .cat-toggle { display: none; }
+        .cat-toggle {
+          margin-top: 14px; padding: 10px 18px; border-radius: 12px;
+          border: 1px solid #cbd5e1; background: #fff; color: #2563eb;
+          font-size: 13px; font-weight: 600;
+        }
+        .cat-toggle:hover { border-color: #2563eb; }
         .calc-label { font-size: 14px; font-weight: 700; color: #111; line-height: 1.3; }
         .calc-desc { font-size: 12px; color: #64748b; line-height: 1.4; }
         .category-label {
-          font-size: 11px; font-weight: 700; color: #64748b;
-          text-transform: uppercase; letter-spacing: 0.07em;
-          margin: 32px 0 12px;
+          display: flex; align-items: center; gap: 8px;
+          font-size: 18px; font-weight: 700; color: #0f172a;
+          letter-spacing: -0.01em; margin: 40px 0 14px;
         }
-        .category-label:first-of-type { margin-top: 0; }
+        [data-cat-block]:first-of-type .category-label { margin-top: 0; }
         .blog-card {
           background: rgba(255,255,255,0.9);
           backdrop-filter: blur(12px);
@@ -239,29 +260,33 @@ export default function Home() {
       <QuickCalculators />
 
       {/* Calculator grid */}
-      <section className="grid-section" style={{ maxWidth: 1100, margin: "0 auto", padding: "40px 24px 48px" }}>
+      <section className="grid-section" data-calc-section style={{ maxWidth: 1100, margin: "0 auto", padding: "40px 24px 48px" }}>
         <h2 style={{ fontSize: 26, fontWeight: 800, color: "#111827", marginBottom: 6, letterSpacing: "-0.01em" }}>Free financial calculators</h2>
         <p style={{ fontSize: 14, color: "#64748b", marginBottom: 20 }}>
           Mortgage, loans, debt, taxes, retirement and insurance, plus health and everyday tools.
         </p>
-        <HomeSearch />
+        <HomeSearch total={calcs.length} />
+        <noscript><style>{`.calc-extra{display:flex!important}.cat-toggle{display:none!important}`}</style></noscript>
         {categories.map((cat) => (
-          <div key={cat.label} data-cat-block>
-            <p className="category-label">{cat.label}</p>
-            <div className="calc-grid">
-              {calcs.slice(cat.start, cat.end).map((c) => (
+          <div key={cat.id} data-cat-block>
+            <h3 className="category-label"><span aria-hidden="true">{cat.icon}</span>{cat.label}</h3>
+            <div className="calc-grid" id={`cat-${cat.id}`}>
+              {calcs.slice(cat.start, cat.end).map((c, i) => (
                 <Link
                   key={c.slug}
                   href={"/" + c.slug}
-                  className="calc-card"
+                  className={`calc-card${collapses(cat) && i >= VISIBLE ? " calc-extra" : ""}`}
                   data-search={(c.label + " " + c.desc + " " + cat.label).toLowerCase()}
                 >
-                  <span className="calc-icon">{c.icon}</span>
+                  <span className="calc-icon" aria-hidden="true">{c.icon}</span>
                   <span className="calc-label">{c.label}</span>
                   <span className="calc-desc">{c.desc}</span>
                 </Link>
               ))}
             </div>
+            {collapses(cat) && (
+              <CategoryToggle gridId={`cat-${cat.id}`} total={cat.end - cat.start} label={cat.label} />
+            )}
           </div>
         ))}
       </section>

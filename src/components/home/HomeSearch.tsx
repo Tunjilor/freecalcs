@@ -10,7 +10,7 @@ import { tokens as t } from "@/lib/calculator/tokens";
 // crawlable. Matching is on each card's data-search attribute (name + desc +
 // category); a category block is hidden when all its cards are filtered out.
 
-export default function HomeSearch() {
+export default function HomeSearch({ total: siteTotal }: { total: number }) {
   const router = useRouter();
   const [count, setCount] = useState<number | null>(null); // null = no active query
   const [singleHref, setSingleHref] = useState("");
@@ -19,6 +19,8 @@ export default function HomeSearch() {
   function applyFilter(raw: string) {
     const query = raw.trim().toLowerCase();
     const toks = query ? query.split(/\s+/) : [];
+    // Reveals cards tucked behind "View all" while a search is active.
+    document.querySelector("[data-calc-section]")?.toggleAttribute("data-searching", toks.length > 0);
     let total = 0;
     let last = "";
     document.querySelectorAll<HTMLElement>("[data-cat-block]").forEach((block) => {
@@ -67,7 +69,7 @@ export default function HomeSearch() {
         type="search"
         autoComplete="off"
         aria-describedby="calc-search-status"
-        placeholder="Search 30+ calculators — e.g. mortgage, 401k, tax…"
+        placeholder={`Search ${siteTotal} calculators — e.g. mortgage, 401k, tax…`}
         onChange={(e) => applyFilter(e.target.value)}
         onFocus={() => setFocused(true)}
         onBlur={() => setFocused(false)}

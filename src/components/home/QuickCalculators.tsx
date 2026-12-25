@@ -5,7 +5,7 @@ import { tokens as t } from "@/lib/calculator/tokens";
 import { initialState, keyFromKeyboard, pressKey, type CalcKey, type CalcState } from "@/lib/home/basic-calc";
 import { formatChange, formatResult, parseInput, percentChange, percentOf, whatPercent } from "@/lib/home/percent-calc";
 
-// The homepage's quick tools: a basic calculator and three percentage forms,
+// The homepage's quick tools: a basic calculator and four percentage forms,
 // side by side on desktop and stacked on mobile. All the math lives in the
 // pure, tested modules under src/lib/home. This file only wires keys and
 // inputs to them. It's server-rendered with example values, so the static
@@ -104,11 +104,16 @@ function PercentageCalculator() {
   const [b2, setB2] = useState("80");
   const [a3, setA3] = useState("50");
   const [b3, setB3] = useState("75");
+  const [a4, setA4] = useState("80");
+  const [b4, setB4] = useState("25");
 
   const r1 = formatResult(percentOf(parseInput(a1), parseInput(b1)));
   const p2 = whatPercent(parseInput(a2), parseInput(b2));
   const r2 = p2 === null ? "—" : `${formatResult(p2)}%`;
   const r3 = formatChange(percentChange(parseInput(a3), parseInput(b3)));
+  const price = parseInput(a4);
+  const off = percentOf(parseInput(b4), price);
+  const r4 = formatResult(price === null || off === null ? null : price - off);
 
   return (
     <div className="qc-card" role="group" aria-labelledby="qc-pct-title">
@@ -138,8 +143,16 @@ function PercentageCalculator() {
         <output className="qc-answer" aria-live="polite">{r3}</output>
       </div>
 
+      <div className="qc-form">
+        <p className="qc-q">
+          <NumField label="Original price" value={a4} onChange={setA4} /> with{" "}
+          <NumField label="Percent off" value={b4} onChange={setB4} /> % off
+        </p>
+        <output className="qc-answer" aria-live="polite">{r4}</output>
+      </div>
+
       <p className="qc-foot">
-        Discounts, increases, differences and more:{" "}
+        Increases, differences and more:{" "}
         <Link href="/percentage">all percentage tools →</Link>
       </p>
     </div>

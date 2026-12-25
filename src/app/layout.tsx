@@ -32,96 +32,97 @@ export const metadata: Metadata = {
 };
 
 const CALCS = [
-  { name: 'Mortgage Calculator', href: '/mortgage', icon: 'H' },
-  { name: 'Mortgage Qualifier', href: '/qualify', icon: 'Q' },
-  { name: 'VA Loan Calculator', href: '/va-loan', icon: 'V' },
-  { name: 'Refinance Calculator', href: '/refinance', icon: 'I' },
-  { name: 'HELOC Calculator', href: '/heloc', icon: 'J' },
-  { name: 'Home Affordability', href: '/home-affordability', icon: 'M' },
-  { name: 'Down Payment', href: '/down-payment', icon: 'W' },
-  { name: 'FHA Loan Calculator', href: '/fha-loan', icon: '◆' },
-  { name: 'USDA Loan Calculator', href: '/usda-loan', icon: '♣' },
-  { name: 'Mortgage Payoff', href: '/mortgage-payoff', icon: '✓' },
-  { name: '15 vs 30 Year Mortgage', href: '/15-vs-30-year-mortgage', icon: '½' },
-  { name: 'Debt-to-Income (DTI)', href: '/debt-to-income', icon: '÷' },
-  { name: 'Amortization Schedule', href: '/amortization', icon: '▤' },
-  { name: 'Closing Costs', href: '/closing-costs', icon: '⚿' },
-  { name: 'Square Footage', href: '/square-footage', icon: '▭' },
-  { name: 'Mortgage Points', href: '/mortgage-points', icon: '•' },
-  { name: 'Mortgage Recast', href: '/mortgage-recast', icon: '⟲' },
-  { name: 'Rent vs Buy', href: '/rent-vs-buy', icon: 'R' },
-  { name: 'Rent Affordability', href: '/rent-affordability', icon: '⌂' },
-  { name: 'Loan & EMI', href: '/loan', icon: 'L' },
-  { name: 'Auto Loan Calculator', href: '/auto-loan', icon: 'U' },
-  { name: 'Personal Loan Calculator', href: '/personal-loan', icon: 'N' },
-  { name: 'Debt Payoff Calculator', href: '/debt-payoff', icon: 'X' },
-  { name: 'Loan Payoff Calculator', href: '/loan-payoff', icon: 'O' },
-  { name: 'Credit Card Payoff', href: '/credit-card-payoff', icon: '$' },
-  { name: 'Debt Consolidation', href: '/debt-consolidation', icon: '≡' },
-  { name: 'Car Affordability', href: '/car-affordability', icon: '⛟' },
-  { name: 'Car Lease Calculator', href: '/car-lease', icon: '↻' },
-  { name: 'Student Loan Calculator', href: '/student-loan', icon: '✎' },
-  { name: 'Salary & Take-Home', href: '/salary', icon: 'S' },
-  { name: 'Income Tax', href: '/tax', icon: 'T' },
-  { name: 'Tax Refund Estimator', href: '/tax-refund', icon: 'F' },
-  { name: 'Paycheck Calculator', href: '/paycheck', icon: 'K' },
-  { name: 'Self-Employment Tax', href: '/self-employment-tax', icon: 'E' },
-  { name: 'Capital Gains Tax', href: '/capital-gains-tax', icon: 'G' },
-  { name: 'Sales Tax Calculator', href: '/sales-tax', icon: '¢' },
-  { name: 'Compound Interest', href: '/compound-interest', icon: 'C' },
-  { name: 'Retirement Calculator', href: '/retirement', icon: 'Z' },
-  { name: 'Retirement Withdrawal', href: '/retirement-withdrawal', icon: '⧗' },
-  { name: '401(k) Calculator', href: '/401k', icon: 'Y' },
-  { name: 'Roth vs Traditional', href: '/roth-vs-traditional', icon: '⊕' },
-  { name: 'Savings Goal', href: '/savings-goal', icon: '★' },
-  { name: 'Emergency Fund', href: '/emergency-fund', icon: '☂' },
-  { name: 'Investment Return (CAGR)', href: '/investment-return', icon: '↗' },
-  { name: 'CD Calculator', href: '/cd', icon: '▣' },
-  { name: 'APY Calculator', href: '/apy-calculator', icon: '%' },
-  { name: 'Simple Interest', href: '/simple-interest', icon: '∗' },
-  { name: 'Future Value', href: '/future-value', icon: '→' },
-  { name: 'Rule of 72', href: '/rule-of-72', icon: '×' },
-  { name: 'Life Insurance', href: '/life-insurance', icon: '✚' },
-  { name: 'Term Life Insurance', href: '/term-life', icon: '❉' },
-  { name: 'Auto Insurance Estimator', href: '/auto-insurance-estimator', icon: '🚗' },
-  { name: 'Percentage Calc', href: '/percentage', icon: '%' },
-  { name: 'Hourly to Salary', href: '/hourly-to-salary', icon: '⏱' },
-  { name: 'Hours Calculator', href: '/hours-calculator', icon: 'h' },
-  { name: 'Time Card Calculator', href: '/time-card-calculator', icon: '▤' },
-  { name: 'Raise Calculator', href: '/raise', icon: '+' },
-  { name: 'Budget (50/30/20)', href: '/budget', icon: '▥' },
-  { name: 'Net Worth', href: '/net-worth', icon: 'Σ' },
-  { name: 'Inflation Calculator', href: '/inflation', icon: '↑' },
-  { name: 'Discount Calculator', href: '/discount', icon: '⁒' },
-  { name: 'Profit Margin', href: '/profit-margin', icon: '‰' },
-  { name: 'Break-Even', href: '/break-even', icon: '=' },
-  { name: 'BMI Calculator', href: '/bmi', icon: 'B' },
-  { name: 'TDEE & Calories', href: '/tdee', icon: 'D' },
-  { name: 'Calorie Deficit', href: '/calorie-deficit', icon: '−' },
-  { name: 'Calorie Calculator', href: '/calorie-calculator', icon: 'C' },
-  { name: 'Body Fat Calculator', href: '/body-fat', icon: '◎' },
-  { name: 'Macro Calculator', href: '/macro', icon: '◐' },
-  { name: 'Running Pace', href: '/pace', icon: '»' },
-  { name: 'Ideal Weight', href: '/ideal-weight', icon: '◇' },
-  { name: 'Height Calculator', href: '/height-calculator', icon: '↕' },
-  { name: 'Water Intake', href: '/water-intake', icon: '≈' },
-  { name: 'Pregnancy Due Date', href: '/pregnancy-due-date', icon: '♡' },
-  { name: 'Ovulation Calculator', href: '/ovulation-calculator', icon: '○' },
-  { name: 'Age Calculator', href: '/age', icon: 'A' },
-  { name: 'Date Calculator', href: '/date-calculator', icon: '▦' },
-  { name: 'Days Until', href: '/days-until', icon: '◷' },
-  { name: 'Days From Today', href: '/30-days-from-today', icon: '+' },
-  { name: 'Time Calculator', href: '/time-calculator', icon: '⏲' },
-  { name: 'Tip Calculator', href: '/tip', icon: 'P' },
-  { name: 'Percent Change', href: '/percent-change', icon: 'Δ' },
-  { name: 'Decimal to Fraction', href: '/decimal-to-fraction', icon: '½' },
-  { name: 'Fraction Calculator', href: '/fraction-calculator', icon: '⅟' },
-  { name: 'Split Expenses', href: '/split-expenses', icon: '⇄' },
-  { name: 'Gas Cost', href: '/fuel-cost', icon: '⛽' },
-  { name: 'Electricity Cost', href: '/electricity-cost', icon: '⚡' },
-  { name: 'Final Grade', href: '/final-grade', icon: '✐' },
-  { name: 'GPA Calculator', href: '/gpa', icon: 'Ⓖ' },
-  { name: 'Grade Calculator', href: '/weighted-grade', icon: '⚖' },
+  { name: 'Mortgage Calculator', href: '/mortgage' },
+  { name: 'Mortgage Qualifier', href: '/qualify' },
+  { name: 'VA Loan Calculator', href: '/va-loan' },
+  { name: 'Refinance Calculator', href: '/refinance' },
+  { name: 'HELOC Calculator', href: '/heloc' },
+  { name: 'Home Affordability', href: '/home-affordability' },
+  { name: 'Down Payment', href: '/down-payment' },
+  { name: 'FHA Loan Calculator', href: '/fha-loan' },
+  { name: 'USDA Loan Calculator', href: '/usda-loan' },
+  { name: 'Mortgage Payoff', href: '/mortgage-payoff' },
+  { name: '15 vs 30 Year Mortgage', href: '/15-vs-30-year-mortgage' },
+  { name: 'Debt-to-Income (DTI)', href: '/debt-to-income' },
+  { name: 'Amortization Schedule', href: '/amortization' },
+  { name: 'Closing Costs', href: '/closing-costs' },
+  { name: 'Square Footage', href: '/square-footage' },
+  { name: 'Mortgage Points', href: '/mortgage-points' },
+  { name: 'Mortgage Recast', href: '/mortgage-recast' },
+  { name: 'Rent vs Buy', href: '/rent-vs-buy' },
+  { name: 'Rent Affordability', href: '/rent-affordability' },
+  { name: 'Loan & EMI', href: '/loan' },
+  { name: 'Auto Loan Calculator', href: '/auto-loan' },
+  { name: 'Personal Loan Calculator', href: '/personal-loan' },
+  { name: 'Debt Payoff Calculator', href: '/debt-payoff' },
+  { name: 'Loan Payoff Calculator', href: '/loan-payoff' },
+  { name: 'Credit Card Payoff', href: '/credit-card-payoff' },
+  { name: 'Debt Consolidation', href: '/debt-consolidation' },
+  { name: 'Car Affordability', href: '/car-affordability' },
+  { name: 'Car Lease Calculator', href: '/car-lease' },
+  { name: 'Student Loan Calculator', href: '/student-loan' },
+  { name: 'Salary & Take-Home', href: '/salary' },
+  { name: 'Income Tax', href: '/tax' },
+  { name: 'Tax Refund Estimator', href: '/tax-refund' },
+  { name: 'Paycheck Calculator', href: '/paycheck' },
+  { name: 'Self-Employment Tax', href: '/self-employment-tax' },
+  { name: 'Capital Gains Tax', href: '/capital-gains-tax' },
+  { name: 'Sales Tax Calculator', href: '/sales-tax' },
+  { name: 'Compound Interest', href: '/compound-interest' },
+  { name: 'Retirement Calculator', href: '/retirement' },
+  { name: 'Retirement Withdrawal', href: '/retirement-withdrawal' },
+  { name: '401(k) Calculator', href: '/401k' },
+  { name: 'Roth vs Traditional', href: '/roth-vs-traditional' },
+  { name: 'Savings Goal', href: '/savings-goal' },
+  { name: 'Emergency Fund', href: '/emergency-fund' },
+  { name: 'Investment Return (CAGR)', href: '/investment-return' },
+  { name: 'CD Calculator', href: '/cd' },
+  { name: 'APY Calculator', href: '/apy-calculator' },
+  { name: 'Simple Interest', href: '/simple-interest' },
+  { name: 'Future Value', href: '/future-value' },
+  { name: 'Rule of 72', href: '/rule-of-72' },
+  { name: 'Life Insurance', href: '/life-insurance' },
+  { name: 'Term Life Insurance', href: '/term-life' },
+  { name: 'Auto Insurance Estimator', href: '/auto-insurance-estimator' },
+  { name: 'Percentage Calc', href: '/percentage' },
+  { name: 'Hourly to Salary', href: '/hourly-to-salary' },
+  { name: 'Hours Calculator', href: '/hours-calculator' },
+  { name: 'Time Card Calculator', href: '/time-card-calculator' },
+  { name: 'Raise Calculator', href: '/raise' },
+  { name: 'Budget (50/30/20)', href: '/budget' },
+  { name: 'Net Worth', href: '/net-worth' },
+  { name: 'Inflation Calculator', href: '/inflation' },
+  { name: 'Discount Calculator', href: '/discount' },
+  { name: 'Profit Margin', href: '/profit-margin' },
+  { name: 'Break-Even', href: '/break-even' },
+  { name: 'BMI Calculator', href: '/bmi' },
+  { name: 'TDEE & Calories', href: '/tdee' },
+  { name: 'Calorie Deficit', href: '/calorie-deficit' },
+  { name: 'Calorie Calculator', href: '/calorie-calculator' },
+  { name: 'Body Fat Calculator', href: '/body-fat' },
+  { name: 'Macro Calculator', href: '/macro' },
+  { name: 'Running Pace', href: '/pace' },
+  { name: 'Ideal Weight', href: '/ideal-weight' },
+  { name: 'Height Calculator', href: '/height-calculator' },
+  { name: 'Water Intake', href: '/water-intake' },
+  { name: 'Pregnancy Due Date', href: '/pregnancy-due-date' },
+  { name: 'Ovulation Calculator', href: '/ovulation-calculator' },
+  { name: 'Age Calculator', href: '/age' },
+  { name: 'Date Calculator', href: '/date-calculator' },
+  { name: 'Days Until', href: '/days-until' },
+  { name: 'Days From Today', href: '/30-days-from-today' },
+  { name: 'Time Calculator', href: '/time-calculator' },
+  { name: 'Tip Calculator', href: '/tip' },
+  { name: 'Percent Change', href: '/percent-change' },
+  { name: 'Decimal to Fraction', href: '/decimal-to-fraction' },
+  { name: 'Fraction Calculator', href: '/fraction-calculator' },
+  { name: 'Split Expenses', href: '/split-expenses' },
+  { name: 'Gas Cost', href: '/fuel-cost' },
+  { name: 'Electricity Cost', href: '/electricity-cost' },
+  { name: 'Final Grade', href: '/final-grade' },
+  { name: 'GPA Calculator', href: '/gpa' },
+  { name: 'Grade Calculator', href: '/weighted-grade' },
+  { name: 'Scientific Calculator', href: '/scientific' },
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -241,7 +242,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
               <a href="/blog" className="nav-link">Blog</a>
               <a href="/about" className="nav-link">About</a>
-              <span style={{ color: '#64748b', fontSize: 12, marginLeft: 8, background: 'rgba(255,255,255,.08)', padding: '3px 10px', borderRadius: 20 }}>100% Free</span>
+              <span style={{ color: '#cbd5e1', fontSize: 12, marginLeft: 8, background: 'rgba(255,255,255,.12)', padding: '3px 10px', borderRadius: 20 }}>100% Free</span>
             </div>
           </div>
         </nav>
@@ -269,7 +270,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     style={{ height: 20, width: 'auto' }}
                   />
                 </div>
-                <p style={{ fontSize: 12, lineHeight: 1.6, margin: '0 0 16px', color: '#64748b' }}>Free, accurate calculators for money, health, and everyday decisions. No sign-up. No ads blocking results. Always free.</p>
+                <p style={{ fontSize: 12, lineHeight: 1.6, margin: '0 0 16px', color: '#94a3b8' }}>Free, accurate calculators for money, health, and everyday decisions. No sign-up. No ads blocking results. Always free.</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
                   <a href="/blog" style={{ color: '#94a3b8', fontSize: 12, textDecoration: 'none' }}>Blog</a>
                   <a href="/about" style={{ color: '#94a3b8', fontSize: 12, textDecoration: 'none' }}>About</a>
@@ -282,11 +283,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
               {/* All Calculators */}
               <div>
-                <p style={{ fontSize: 11, fontWeight: 700, color: '#475569', textTransform: 'uppercase', letterSpacing: '.1em', margin: '0 0 14px' }}>All Calculators</p>
+                <p style={{ fontSize: 11, fontWeight: 700, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '.1em', margin: '0 0 14px' }}>All Calculators</p>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(170px,1fr))', gap: '6px 12px' }}>
                   {CALCS.map(c => (
                     <a key={c.href} href={c.href} style={{ color: '#94a3b8', fontSize: 13, textDecoration: 'none', padding: '4px 0', display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <span style={{ width: 22, height: 22, borderRadius: 5, background: '#1e293b', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 10, fontWeight: 700, color: '#60a5fa', flexShrink: 0 }}>{c.icon}</span>
                       {c.name}
                     </a>
                   ))}
@@ -296,10 +296,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
             {/* Bottom bar */}
             <div style={{ borderTop: '1px solid #1e293b', paddingTop: 20, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-              <p style={{ fontSize: 12, margin: 0, color: '#475569' }}>
+              <p style={{ fontSize: 12, margin: 0, color: '#94a3b8' }}>
                 &copy; 2026 FreeCalcs &mdash; Free tools, always.
               </p>
-              <p style={{ fontSize: 11, margin: 0, color: '#334155' }}>
+              <p style={{ fontSize: 11, margin: 0, color: '#94a3b8' }}>
                 Not financial, tax, or medical advice. For informational purposes only.
               </p>
             </div>
