@@ -249,7 +249,7 @@ export default function Home() {
             Mortgage, tax, budgeting, investing and health calculators with instant, private results. No sign-up, always free.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-            {[["Mortgage","mortgage"],["Salary","salary"],["Tax 2026","tax"],["Amortization","amortization"]].map(([label, slug]) => (
+            {[["Mortgage","mortgage"],["Salary","salary"],["Tax 2026","tax"],["Amortization","amortization"],["Tip","tip"]].map(([label, slug]) => (
               <Link key={slug} href={"/"+slug} style={{ background: "rgba(255,255,255,0.15)", color: "#fff", fontSize: 13, fontWeight: 600, padding: "10px 20px", borderRadius: 12, textDecoration: "none", transition: "background 0.15s", backdropFilter: "blur(8px)" }}>{label}</Link>
             ))}
           </div>
